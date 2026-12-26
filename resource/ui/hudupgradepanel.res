@@ -319,7 +319,7 @@
 			"visible"		"0"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"239 128 73 255"
+			"bgcolor_override"	"ColorCyan"
 			"PaintBackgroundType"	"0"
 		}
 
@@ -337,7 +337,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"97 94 85 255"
+			"bgcolor_override"	"UpgradeCardDark"
 			"PaintBackgroundType"	"0"
 		}
 
@@ -355,7 +355,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"97 94 85 255"
+			"bgcolor_override"	"UpgradeCardDark"
 			"PaintBackgroundType"	"0"
 		}
 
@@ -373,7 +373,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"97 94 85 255"
+			"bgcolor_override"	"UpgradeCardDark"
 			"PaintBackgroundType"	"0"
 		}
 
@@ -391,7 +391,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"97 94 85 255"
+			"bgcolor_override"	"UpgradeCardDark"
 			"PaintBackgroundType"	"0"
 		}
 
@@ -409,7 +409,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"97 94 85 255"
+			"bgcolor_override"	"UpgradeCardDark"
 			"PaintBackgroundType"	"0"
 		}
 
@@ -427,7 +427,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"97 94 85 255"
+			"bgcolor_override"	"UpgradeCardDark"
 			"PaintBackgroundType"	"0"
 		}
 
