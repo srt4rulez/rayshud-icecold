@@ -1,3 +1,40 @@
+# rayshud-icecold
+
+My personal version of [rayshud](https://github.com/raysfire/rayshud), a Team Fortress 2 HUD by raysfire. All credit for the HUD goes to them and the contributors listed below. This fork just adds a few changes I wanted.
+
+**[Download this version](https://github.com/srt4rulez/rayshud-icecold/archive/refs/heads/master.zip)**, then follow the [installation steps](#installation) from step 2. The other download links on this page are for the original rayshud.
+
+## What's different
+
+- **Medic heal target:** now sits just below the crosshair. It used to be low on the screen, where it was hard to see while healing.
+- **Class selection:** shows the class models, like TF2's own menu. I think it looks better and is easier to read than rayshud's version. It still uses rayshud's font and has hotkeys.
+- **MvM scoreboard:** shows the mission's difficulty next to its name, which rayshud left out.
+- **Welcome, map info and movie screens:** show which key to press. Most of these shortcuts already worked, but nothing on screen told you about them. Other rayshud menus already show theirs, so now these match.
+
+| Key | Action |
+| --- | --- |
+| <kbd>E</kbd> | Continue, close or skip the movie |
+| <kbd>Q</kbd> | Back |
+| <kbd>W</kbd> | Watch the movie |
+| <kbd>R</kbd> | Replay the movie (training only) |
+
+## Known quirks
+
+- If you open map info after joining a team, `[Q]` still shows but does nothing. TF2 hides the Back button there, and the HUD can't hide the label with it.
+- `[W]` can also show without its button, on maps with no movie or one you haven't watched yet.
+
+## Checking for mistakes
+
+Every push is checked for broken HUD files, such as missing brackets or unknown colors and fonts. To run the same check on Windows, from the HUD's folder:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .github\scripts\check-hud.ps1
+```
+
+---
+
+*Everything below is the original rayshud README.*
+
 <div align="center">
 
   <img width="836" height="417" alt="image" src="https://github.com/user-attachments/assets/3caba8b7-185e-49b9-b5e1-dee541741e6f" />
