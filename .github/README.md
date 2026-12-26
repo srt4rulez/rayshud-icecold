@@ -12,6 +12,7 @@ My personal version of [rayshud](https://github.com/raysfire/rayshud), a Team Fo
 - **MvM upgrade station:** uses deep teal cards to match the HUD, instead of TF2's brown and orange. The upgrade names and prices are also slightly smaller.
 - **Health number:** is green at full health, white when hurt and orange when low (below 49%), so you can tell at a glance whether you need a health pack.
 - **Welcome, map info and movie screens:** show which key to press. Most of these shortcuts already worked, but nothing on screen told you about them. Other rayshud menus already show theirs, so now these match.
+- **Accent color:** can be changed in HUD Options, for anyone who'd like something other than cyan. Pick one, then click **Restart to apply**, which closes TF2 and opens it again. If you're in a match, you'll leave it.
 
 | Key | Action |
 | --- | --- |
@@ -24,6 +25,8 @@ My personal version of [rayshud](https://github.com/raysfire/rayshud), a Team Fo
 
 - If you open map info after joining a team, `[Q]` still shows but does nothing. TF2 hides the Back button there, and the HUD can't hide the label with it.
 - `[W]` can also show without its button, on maps with no movie or one you haven't watched yet.
+- The buttons and dots in the MvM upgrade station are images, so they stay cyan with any accent color.
+- After **Restart to apply**, TF2 can say the coordinator isn't available and not show your rank for a few seconds, until it reconnects.
 
 ## Checking for mistakes
 

@@ -1,3 +1,5 @@
+#base "../../../cfg/rayshud_accent.txt"	// Accent color picked in HUD Options. Must come first, and may not exist.
+#base "scheme/accents.res"
 #base "sourceschemebase.res"
 
 Scheme
@@ -16,9 +18,6 @@ Scheme
 		"Black"						"17 17 17 255"
 		"Blank"						"0 0 0 0"
 		"HudBlack"					"0 0 0 200"
-		"Cyan"						"72 255 255 255"
-		"DarkCyan"					"53 152 169 255"
-		"DarkCyanDim"				"53 152 169 128"
 
 		// BASE COLORS
 		//---------------------------------------------
@@ -56,6 +55,8 @@ Scheme
 
 	BaseSettings
 	{
+		"Cyan"							"ColorCyan"
+
 		// scheme-specific colors
 		Border.Bright					"Blank"
 		Border.Dark						"Blank"

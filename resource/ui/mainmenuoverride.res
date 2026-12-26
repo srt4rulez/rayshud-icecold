@@ -1,3 +1,4 @@
+#base "../../../../cfg/rayshud_accent_menu.txt"	// Marks the picked accent color. Must come first, and may not exist.
 #base "../preload.res"
 #base "../tools.res"
 

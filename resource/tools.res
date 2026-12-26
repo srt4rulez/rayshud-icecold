@@ -8,7 +8,7 @@
 		"ypos"				"100"
 		"zpos"				"200"
 		"wide"				"345"
-		"tall"				"230"
+		"tall"				"286"
 		"visible"			"0"
 		"paintbackground"	"1"
 		"paintborder"		"0"
@@ -780,6 +780,306 @@
 			"defaultFgColor_override" 	"255 0 255 255"
 			"armedFgColor_override" 	"150 0 150 255"
 			"depressedFgColor_override" "255 0 255 255"
+		}
+
+		//---------------
+
+		"AccentLabel"
+		{
+			"ControlName"			"CExLabel"
+			"fieldName"				"AccentLabel"
+			"xpos"					"0"
+			"ypos"					"25"
+			"zpos"					"16"
+			"wide"					"150"
+			"tall"					"15"
+			"visible"				"1"
+			"enabled"				"1"
+			"labelText"				"Accent Color"
+			"font"					"HudFontSmall"
+			"textAlignment"			"center"
+
+			"pin_to_sibling"		"DamageLabel"
+			"pin_corner_to_sibling" "PIN_TOPLEFT"
+			"pin_to_sibling_corner" "PIN_BOTTOMLEFT"
+		}
+
+		"AccentCyan"
+		{
+			"ControlName"			"CExImageButton"
+			"fieldname"				"AccentCyan"
+			"xpos"					"-1"
+			"ypos"					"2"
+			"zpos"					"16"
+			"wide"					"20"
+			"tall"					"20"
+			"visible"				"1"
+			"enabled"				"1"
+			"labelText"				"#"
+			"command"				"engine exec rayshud/accent_cyan"
+			"actionsignallevel"		"2"
+			"font"					"CustomIcons"
+			"textAlignment"			"center"
+			"paintbackground"		"0"
+
+			"sound_depressed"		"UI/buttonclick.wav"
+			"sound_released"		"UI/buttonclickrelease.wav"
+
+			"pin_to_sibling"		"AccentLabel"
+			"pin_corner_to_sibling"	"PIN_TOPLEFT"
+			"pin_to_sibling_corner"	"PIN_BOTTOMLEFT"
+
+			"defaultFgColor_override"	"72 255 255 255"
+			"armedFgColor_override"		"42 150 150 255"
+			"depressedFgColor_override"	"72 255 255 255"
+		}
+
+		"AccentOrange"
+		{
+			"ControlName"			"CExImageButton"
+			"fieldname"				"AccentOrange"
+			"xpos"					"1"
+			"ypos"					"0"
+			"zpos"					"16"
+			"wide"					"20"
+			"tall"					"20"
+			"visible"				"1"
+			"enabled"				"1"
+			"labelText"				"#"
+			"command"				"engine exec rayshud/accent_orange"
+			"actionsignallevel"		"2"
+			"font"					"CustomIcons"
+			"textAlignment"			"center"
+			"paintbackground"		"0"
+
+			"sound_depressed"		"UI/buttonclick.wav"
+			"sound_released"		"UI/buttonclickrelease.wav"
+
+			"pin_to_sibling"		"AccentCyan"
+			"pin_corner_to_sibling"	"PIN_TOPLEFT"
+			"pin_to_sibling_corner"	"PIN_TOPRIGHT"
+
+			"defaultFgColor_override"	"255 150 40 255"
+			"armedFgColor_override"		"150 88 23 255"
+			"depressedFgColor_override"	"255 150 40 255"
+		}
+
+		"AccentRed"
+		{
+			"ControlName"			"CExImageButton"
+			"fieldname"				"AccentRed"
+			"xpos"					"1"
+			"ypos"					"0"
+			"zpos"					"16"
+			"wide"					"20"
+			"tall"					"20"
+			"visible"				"1"
+			"enabled"				"1"
+			"labelText"				"#"
+			"command"				"engine exec rayshud/accent_red"
+			"actionsignallevel"		"2"
+			"font"					"CustomIcons"
+			"textAlignment"			"center"
+			"paintbackground"		"0"
+
+			"sound_depressed"		"UI/buttonclick.wav"
+			"sound_released"		"UI/buttonclickrelease.wav"
+
+			"pin_to_sibling"		"AccentOrange"
+			"pin_corner_to_sibling"	"PIN_TOPLEFT"
+			"pin_to_sibling_corner"	"PIN_TOPRIGHT"
+
+			"defaultFgColor_override"	"255 70 70 255"
+			"armedFgColor_override"		"150 41 41 255"
+			"depressedFgColor_override"	"255 70 70 255"
+		}
+
+		"AccentGreen"
+		{
+			"ControlName"			"CExImageButton"
+			"fieldname"				"AccentGreen"
+			"xpos"					"1"
+			"ypos"					"0"
+			"zpos"					"16"
+			"wide"					"20"
+			"tall"					"20"
+			"visible"				"1"
+			"enabled"				"1"
+			"labelText"				"#"
+			"command"				"engine exec rayshud/accent_green"
+			"actionsignallevel"		"2"
+			"font"					"CustomIcons"
+			"textAlignment"			"center"
+			"paintbackground"		"0"
+
+			"sound_depressed"		"UI/buttonclick.wav"
+			"sound_released"		"UI/buttonclickrelease.wav"
+
+			"pin_to_sibling"		"AccentRed"
+			"pin_corner_to_sibling"	"PIN_TOPLEFT"
+			"pin_to_sibling_corner"	"PIN_TOPRIGHT"
+
+			"defaultFgColor_override"	"90 255 90 255"
+			"armedFgColor_override"		"53 150 53 255"
+			"depressedFgColor_override"	"90 255 90 255"
+		}
+
+		"AccentYellow"
+		{
+			"ControlName"			"CExImageButton"
+			"fieldname"				"AccentYellow"
+			"xpos"					"1"
+			"ypos"					"0"
+			"zpos"					"16"
+			"wide"					"20"
+			"tall"					"20"
+			"visible"				"1"
+			"enabled"				"1"
+			"labelText"				"#"
+			"command"				"engine exec rayshud/accent_yellow"
+			"actionsignallevel"		"2"
+			"font"					"CustomIcons"
+			"textAlignment"			"center"
+			"paintbackground"		"0"
+
+			"sound_depressed"		"UI/buttonclick.wav"
+			"sound_released"		"UI/buttonclickrelease.wav"
+
+			"pin_to_sibling"		"AccentGreen"
+			"pin_corner_to_sibling"	"PIN_TOPLEFT"
+			"pin_to_sibling_corner"	"PIN_TOPRIGHT"
+
+			"defaultFgColor_override"	"255 225 60 255"
+			"armedFgColor_override"		"150 132 35 255"
+			"depressedFgColor_override"	"255 225 60 255"
+		}
+
+		"AccentPink"
+		{
+			"ControlName"			"CExImageButton"
+			"fieldname"				"AccentPink"
+			"xpos"					"1"
+			"ypos"					"0"
+			"zpos"					"16"
+			"wide"					"20"
+			"tall"					"20"
+			"visible"				"1"
+			"enabled"				"1"
+			"labelText"				"#"
+			"command"				"engine exec rayshud/accent_pink"
+			"actionsignallevel"		"2"
+			"font"					"CustomIcons"
+			"textAlignment"			"center"
+			"paintbackground"		"0"
+
+			"sound_depressed"		"UI/buttonclick.wav"
+			"sound_released"		"UI/buttonclickrelease.wav"
+
+			"pin_to_sibling"		"AccentYellow"
+			"pin_corner_to_sibling"	"PIN_TOPLEFT"
+			"pin_to_sibling_corner"	"PIN_TOPRIGHT"
+
+			"defaultFgColor_override"	"255 110 200 255"
+			"armedFgColor_override"		"150 64 118 255"
+			"depressedFgColor_override"	"255 110 200 255"
+		}
+
+		"AccentWhite"
+		{
+			"ControlName"			"CExImageButton"
+			"fieldname"				"AccentWhite"
+			"xpos"					"1"
+			"ypos"					"0"
+			"zpos"					"16"
+			"wide"					"20"
+			"tall"					"20"
+			"visible"				"1"
+			"enabled"				"1"
+			"labelText"				"#"
+			"command"				"engine exec rayshud/accent_white"
+			"actionsignallevel"		"2"
+			"font"					"CustomIcons"
+			"textAlignment"			"center"
+			"paintbackground"		"0"
+
+			"sound_depressed"		"UI/buttonclick.wav"
+			"sound_released"		"UI/buttonclickrelease.wav"
+
+			"pin_to_sibling"		"AccentPink"
+			"pin_corner_to_sibling"	"PIN_TOPLEFT"
+			"pin_to_sibling_corner"	"PIN_TOPRIGHT"
+
+			"defaultFgColor_override"	"242 242 242 255"
+			"armedFgColor_override"		"142 142 142 255"
+			"depressedFgColor_override"	"242 242 242 255"
+		}
+
+		// Moved under the picked color by tf/cfg/rayshud_accent_menu.txt
+		"AccentSelected"
+		{
+			"ControlName"			"ImagePanel"
+			"fieldName"				"AccentSelected"
+			"xpos"					"0"
+			"ypos"					"1"
+			"zpos"					"17"
+			"wide"					"20"
+			"tall"					"2"
+			"visible"				"1"
+			"enabled"				"1"
+			"fillcolor"				"TanLight"
+
+			"pin_to_sibling"		"AccentCyan"
+			"pin_corner_to_sibling" "PIN_TOPLEFT"
+			"pin_to_sibling_corner" "PIN_BOTTOMLEFT"
+		}
+
+		"AccentDefaultLabel"
+		{
+			"ControlName"			"CExLabel"
+			"fieldName"				"AccentDefaultLabel"
+			"xpos"					"7"
+			"ypos"					"5"
+			"zpos"					"16"
+			"wide"					"34"
+			"tall"					"11"
+			"visible"				"1"
+			"enabled"				"1"
+			"labelText"				"Default"
+			"font"					"ItemFontNameSmallest"
+			"textAlignment"			"center"
+
+			"pin_to_sibling"		"AccentCyan"
+			"pin_corner_to_sibling" "PIN_TOPLEFT"
+			"pin_to_sibling_corner" "PIN_BOTTOMLEFT"
+		}
+
+		"AccentRestart"
+		{
+			"ControlName"			"CExButton"
+			"fieldName"				"AccentRestart"
+			"xpos"					"-47"
+			"ypos"					"4"
+			"zpos"					"16"
+			"wide"					"99"
+			"tall"					"16"
+			"visible"				"1"
+			"enabled"				"1"
+			"labelText"				"Restart to apply"
+			"command"				"engine _restart"
+			"actionsignallevel"		"2"
+			"font"					"HudFontSmallest"
+			"textAlignment"			"center"
+			"sound_depressed"		"UI/buttonclick.wav"
+			"sound_released"		"UI/buttonclickrelease.wav"
+
+			"defaultBgColor_override" 	"TransparentBlack"
+			"armedBgColor_override"		"HudBlack"
+			"depressedBgColor_override" "TransparentBlack"
+			"selectedBgColor_override" 	"HudBlack"
+
+			"pin_to_sibling"		"AccentCyan"
+			"pin_corner_to_sibling" "PIN_TOPLEFT"
+			"pin_to_sibling_corner" "PIN_BOTTOMLEFT"
 		}
 	}
 }

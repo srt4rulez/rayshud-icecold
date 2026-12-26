@@ -243,7 +243,7 @@
 			"pinCorner"		"0"
 			"visible"		"1"
 			"enabled"		"1"
-			"fgcolor_override" "72 255 255 255"
+			"fgcolor_override" "ColorCyan"
 		}
 		"NextInputPageButton"
 		{
@@ -408,7 +408,7 @@
 			"pinCorner"		"0"
 			"visible"		"1"
 			"enabled"		"1"
-			"fgcolor_override" "72 255 255 255"
+			"fgcolor_override" "ColorCyan"
 		}
 		"NextPageButton"
 		{

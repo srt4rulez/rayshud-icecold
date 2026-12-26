@@ -1,3 +1,5 @@
+#base "../../../cfg/rayshud_accent.txt"	// Accent color picked in HUD Options. Must come first, and may not exist.
+#base "scheme/accents.res"
 #base "scheme/clientscheme_settings.res"
 #base "scheme/clientscheme_borders.res"
 #base "scheme/clientscheme_colors.res"

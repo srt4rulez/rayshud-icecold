@@ -5,6 +5,11 @@ Scheme
 	// controls use these to determine their settings
 	BaseSettings
 	{
+		// These follow the accent color, see accents.res
+		"Ammo In Reserve"			"ColorCyan"
+		"Damage Numbers"			"ColorCyan"
+		"Button Color"				"ColorCyan"
+
 		// vgui_controls color specifications
 		ReplayBrowser.BgColor							"DarkBrown"
 		ReplayBrowser.Details.TitleEdit.Carat.FgColor	"200 128 255 255"

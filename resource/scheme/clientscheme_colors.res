@@ -9,10 +9,6 @@ Scheme
 		"ColorRed"					"255 0 0 255"
 		"ColorYellow"				"255 255 0 255"
 		"ColorGreen"				"48 255 48 255"
-		"ColorCyan"					"72 255 255 255"
-		"ColorCyanShadow"			"72 100 100 255"
-		"DarkCyan"					"53 152 169 255"
-		"DarkCyanDim"				"53 152 169 128"
 		"ColorBlue"					"0 0 255 255"
 		"ColorPurple"				"128 0 255 255"
 		"ColorMagenta"				"255 0 255 255"
@@ -28,7 +24,6 @@ Scheme
 		// GAMEPLAY
 		//---------------------------------------------
 		"Ammo In Clip"				"48 255 48 255"
-		"Ammo In Reserve"			"72 255 255 255"
 		"Ammo In Clip Low"			"255 42 130 255"
 		"Ammo In Reserve Low"		"255 128 28 255"
 		"Health Normal"				"235 226 202 255"
@@ -40,9 +35,7 @@ Scheme
 		"UpgradeCard"				"31 74 82 255"
 		"UpgradeCardDark"			"24 59 66 255"
 		"Heal Numbers"				"48 255 48 255"
-		"Damage Numbers"			"72 255 255 255"
 		"ItemPanelBG"				"50 50 50 255"
-		"Button Color"				"72 255 255 255"
 		//---------------------------------------------
 		// CROSSHAIR COLORS
 		//---------------------------------------------

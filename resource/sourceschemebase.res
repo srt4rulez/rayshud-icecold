@@ -22,8 +22,6 @@ Scheme
 		"Orange"			"255 155 0 255"
 		"TransparentBlack"	"0 0 0 128"
 		"Black"				"0 0 0 255"
-		"DarkCyan"			"53 152 169 255"
-		"DarkCyanDim"		"53 152 169 128"
 
 		"Blank"				"0 0 0 0"
 		

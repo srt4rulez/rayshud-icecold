@@ -95,13 +95,21 @@ function Read-KeyValues([string]$path) {
 	$doc
 }
 
-# Finds a #base file. Customizations are written to be copied into resource/ui first.
-function Resolve-Base($doc, [string]$name) {
-	$path = [IO.Path]::GetFullPath([IO.Path]::Combine([IO.Path]::GetDirectoryName($doc.Path), $name))
-	if ([IO.File]::Exists($path)) { return $path }
+# Files outside the HUD, such as settings saved in tf/cfg, may not exist yet.
+function Test-Outside([string]$path) { -not $path.StartsWith($Root + [IO.Path]::DirectorySeparatorChar, [StringComparison]::OrdinalIgnoreCase) }
+
+# Where a #base file could be. Customizations are written to be copied into resource/ui first.
+function Get-BasePaths($doc, [string]$name) {
+	[IO.Path]::GetFullPath([IO.Path]::Combine([IO.Path]::GetDirectoryName($doc.Path), $name))
 	if ($doc.File -like 'resource/ui/#customizations/*') {
-		$path = [IO.Path]::GetFullPath([IO.Path]::Combine("$Root/resource/ui", $name))
-		if ([IO.File]::Exists($path)) { return $path }
+		[IO.Path]::GetFullPath([IO.Path]::Combine("$Root/resource/ui", $name))
+	}
+}
+
+# Finds a #base file inside the HUD.
+function Resolve-Base($doc, [string]$name) {
+	foreach ($path in Get-BasePaths $doc $name) {
+		if (-not (Test-Outside $path) -and [IO.File]::Exists($path)) { return $path }
 	}
 	$null
 }
@@ -218,7 +226,8 @@ foreach ($file in $files) {
 	$isScheme = $doc.File -match '^resource/([^/]*scheme[^/]*\.res|scheme/)'
 
 	foreach ($node in $doc.Top.Children) {
-		if ($node.Key -eq '#base' -and $null -eq (Resolve-Base $doc $node.Value)) {
+		if ($node.Key -eq '#base' -and $null -eq (Resolve-Base $doc $node.Value) -and
+			-not (Get-BasePaths $doc $node.Value | Where-Object { Test-Outside $_ })) {
 			Add-Problem $doc $node.Index "#base file '$($node.Value)' does not exist"
 		}
 	}
