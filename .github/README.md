@@ -8,7 +8,7 @@ My personal version of [rayshud](https://github.com/raysfire/rayshud), a Team Fo
 
 - **Medic heal target:** now sits just below the crosshair. It used to be low on the screen, where it was hard to see while healing.
 - **Class selection:** shows the class models, like TF2's own menu. I think it looks better and is easier to read than rayshud's version. It still uses rayshud's font and has hotkeys.
-- **MvM scoreboard:** shows the mission's difficulty next to its name, which rayshud left out.
+- **MvM scoreboard:** shows the mission's difficulty above its name, which rayshud left out.
 - **Welcome, map info and movie screens:** show which key to press. Most of these shortcuts already worked, but nothing on screen told you about them. Other rayshud menus already show theirs, so now these match.
 
 | Key | Action |

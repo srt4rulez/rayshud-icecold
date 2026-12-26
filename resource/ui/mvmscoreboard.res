@@ -31,53 +31,35 @@
 
 	"DifficultyContainer"
 	{
-		"ControlName"				"EditablePanel"
-		"fieldName"					"DifficultyContainer"
-		"xpos"						"6"
-		"ypos"						"0"
-		"wide"						"150"
-		"tall"						"30"
-		"visible"					"1"
-
-		"pin_to_sibling"			"PopFileLabel"
-		"pin_corner_to_sibling"		"0"
-		"pin_to_sibling_corner"		"1"
+		"ControlName"		"EditablePanel"
+		"fieldName"			"DifficultyContainer"
+		"xpos"				"c-265"
+		"ypos"				"c-39"
+		"wide"				"150"
+		"tall"				"14"
+		"visible"			"1"
 
 		"DifficultyLabel"
 		{
-			"ControlName"			"CExLabel"
-			"fieldName"				"DifficultyLabel"
-			"font"					"HudFontSmallest"
-			"labelText"				"#TF_MvM_Difficulty"
-			"visible"				"0"
-		}
-
-		"DifficultyDash"
-		{
-			"ControlName"			"CExLabel"
-			"fieldName"				"DifficultyDash"
-			"font"					"HudFontMedium"
-			"labelText"				"-"
-			"textAlignment"			"west"
-			"xpos"					"0"
-			"ypos"					"0"
-			"wide"					"14"
-			"tall"					"30"
-			"fgcolor"				"TanLight"
+			"ControlName"	"CExLabel"
+			"fieldName"		"DifficultyLabel"
+			"font"			"HudFontSmallest"
+			"labelText"		"#TF_MvM_Difficulty"
+			"visible"		"0"
 		}
 
 		"DifficultyValue"
 		{
-			"ControlName"			"CExLabel"
-			"fieldName"				"DifficultyValue"
-			"font"					"HudFontMedium"
-			"labelText"				"%difficultyvalue%"
-			"textAlignment"			"west"
-			"xpos"					"14"
-			"ypos"					"0"
-			"wide"					"150"
-			"tall"					"30"
-			"fgcolor"				"TanLight"
+			"ControlName"	"CExLabel"
+			"fieldName"		"DifficultyValue"
+			"font"			"HudFontSmall"
+			"labelText"		"%difficultyvalue%"
+			"textAlignment"	"west"
+			"xpos"			"0"
+			"ypos"			"0"
+			"wide"			"150"
+			"tall"			"14"
+			"fgcolor"		"Gray"
 		}
 	}
 
