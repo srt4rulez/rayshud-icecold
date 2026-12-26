@@ -75,19 +75,58 @@
 		"scaleImage"	"1"
 	}
 
+	// The game never says if you're at full health, but %MaxHealth% is blank when you are.
+	// These two labels only have room for their middle line. The extra lines move the
+	// number into view on one label and out of view on the other. Don't reflow the text.
+	"PlayerHealthFull"
+	{
+		"ControlName"	"CExLabel"
+		"fieldName"		"PlayerHealthFull"
+		"xpos"			"100"
+		"ypos"			"22"
+		"zpos"			"5"
+		"wide"			"100"
+		"tall"			"56"
+		"xpos_minmode"	"122"
+		"ypos_minmode"	"34"
+		"wide_minmode"	"56"
+		"tall_minmode"	"32"
+		"visible"		"1"
+		"enabled"		"1"
+		"labelText"		"%MaxHealth% %MaxHealth% %MaxHealth%
+
+%Health%
+
+%MaxHealth%"
+		"textAlignment"	"center"
+		"centerwrap"	"1"
+		"font"			"Cerbetica56"
+		"font_minmode"	"Cerbetica32"
+		"fgcolor"		"Health Full"
+	}
+
 	"PlayerHealthValue"
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"PlayerHealthValue"
-		"xpos"			"0"
-		"ypos"			"0"
+		"xpos"			"100"
+		"ypos"			"22"
 		"zpos"			"5"
-		"wide"			"300"
-		"tall"			"100"
+		"wide"			"100"
+		"tall"			"56"
+		"xpos_minmode"	"122"
+		"ypos_minmode"	"34"
+		"wide_minmode"	"56"
+		"tall_minmode"	"32"
 		"visible"		"1"
 		"enabled"		"1"
-		"labelText"		"%Health%"
+		"labelText"		"%MaxHealth%
+
+
+%Health%
+%MaxHealth% %MaxHealth% %MaxHealth%"
 		"textAlignment"	"center"
+		"centerwrap"	"1"
 		"font"			"Cerbetica56"
 		"font_minmode"	"Cerbetica32"
 		"fgcolor"		"Health Normal"
@@ -97,9 +136,9 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"PlayerHealthShadow"
-		"xpos"			"-2"
-		"ypos"			"-2"
-		"zpos"			"5"
+		"xpos"			"2"
+		"ypos"			"2"
+		"zpos"			"4"
 		"wide"			"300"
 		"tall"			"100"
 		"visible"		"1"
@@ -109,10 +148,6 @@
 		"font"			"Cerbetica56"
 		"font_minmode"	"Cerbetica32"
 		"fgcolor"		"0 0 0 200"
-
-		"pin_to_sibling"		"PlayerHealthValue"
-		"pin_corner_to_sibling"	"PIN_TOPLEFT"
-		"pin_to_sibling_corner"	"PIN_TOPLEFT"
 	}
 
 	"PlayerStatusMaxHealthValue"

@@ -32,6 +32,7 @@ Scheme
 		"Ammo In Clip Low"			"255 42 130 255"
 		"Ammo In Reserve Low"		"255 128 28 255"
 		"Health Normal"				"235 226 202 255"
+		"Health Full"				"140 225 125 255"
 		"Health Buff"				"48 255 48 255"
 		"Health Hurt"				"255 153 0 255"
 		"Heal Numbers"				"48 255 48 255"

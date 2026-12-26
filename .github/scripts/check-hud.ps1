@@ -25,7 +25,8 @@ class Node {
 
 $ErrorActionPreference = 'Stop'
 $Root = (Resolve-Path -LiteralPath $Root).ProviderPath.TrimEnd('\', '/')
-$tokenPattern = [regex]'//[^\r\n]*|"[^"\r\n]*"|[{}]|\[[^\]\r\n]*\]|[^\s"{}]+|"'
+# labelText may span lines when it is made of %variables%.
+$tokenPattern = [regex]'//[^\r\n]*|(?<=labelText"\s{1,20})"%[^"{}]*%"|"[^"\r\n]*"|[{}]|\[[^\]\r\n]*\]|[^\s"{}]+|"'
 $problems = New-Object System.Collections.Generic.List[object]
 $parsed = @{}
 

@@ -4,6 +4,7 @@ event HudHealthBonusPulse
 	Animate	PlayerStatusHealthBonusImage	Alpha		"255"				Linear 0.0 0.2
 	Animate	PlayerStatusHealthBonusImage	Alpha		"0"					Linear 0.2 0.4
 
+	Animate	PlayerHealthFull				FgColor		"Health Buff"		Accel 0.0 0.0
 	Animate	PlayerHealthValue				FgColor		"Health Buff"		Accel 0.0 0.0
 	Animate	TargetHealthValue				FgColor		"Health Buff"		Accel 0.0 0.0
 
@@ -15,6 +16,7 @@ event HudHealthBonusPulseStop
 	StopEvent HudHealthBonusPulse			0.0
 	StopEvent HudHealthBonusPulseLoop		0.0
 
+	Animate	PlayerHealthFull				FgColor		"Health Full"		Accel 0.0 0.0
 	Animate	PlayerHealthValue				FgColor		"Health Normal"		Accel 0.0 0.0
 	Animate	TargetHealthValue				FgColor		"Health Normal"		Accel 0.0 0.0
 }
