@@ -1,0 +1,3 @@
+resource/ui/classselection_sc.res: 'RandomHintIcon' is pinned to 'random2', which is not next to it
+resource/ui/econ/collectioncraftingdialog_base.res: 'BackgroundButton' is pinned to 'MainContainer', which is not next to it
+resource/ui/econ/collectioncraftingdialog_base.res: 'CloseButton' is pinned to 'MainContainer', which is not next to it

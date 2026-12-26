@@ -1,0 +1,15 @@
+name: Check HUD
+
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Look for broken HUD files
+        shell: powershell
+        run: .github\scripts\check-hud.ps1
