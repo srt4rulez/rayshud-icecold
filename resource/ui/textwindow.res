@@ -107,7 +107,7 @@
 		"pinCorner"			"2"
 		"visible"			"1"
 		"enabled"			"1"
-		"labelText"			"#TF_Continue"
+		"labelText"			"[E] CONTINUE"
 		"textAlignment"		"center"
 		"dulltext"			"0"
 		"brighttext"		"0"

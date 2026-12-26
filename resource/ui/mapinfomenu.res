@@ -254,4 +254,70 @@
 		"labelText"		"&Q"
 		"command"		"back"
 	}
+
+	"MapInfoContinueKey"
+	{
+		"ControlName"	"CExLabel"
+		"fieldName"		"MapInfoContinueKey"
+		"xpos"			"-28"
+		"ypos"			"0"
+		"zpos"			"3"
+		"wide"			"30"
+		"tall"			"40"
+		"visible"		"1"
+		"enabled"		"1"
+		"labelText"		"[E]"
+		"textAlignment"	"east"
+		"font"			"HudFontMedium"
+		"fgcolor"		"TanLight"
+		"mouseinputenabled"	"0"
+
+		"pin_to_sibling"			"MapInfoContinue"
+		"pin_corner_to_sibling"		"PIN_TOPLEFT"
+		"pin_to_sibling_corner"		"PIN_TOPLEFT"
+	}
+
+	"MapInfoBackKey"
+	{
+		"ControlName"	"CExLabel"
+		"fieldName"		"MapInfoBackKey"
+		"xpos"			"-42"
+		"ypos"			"0"
+		"zpos"			"3"
+		"wide"			"30"
+		"tall"			"40"
+		"visible"		"1"
+		"enabled"		"1"
+		"labelText"		"[Q]"
+		"textAlignment"	"east"
+		"font"			"HudFontMedium"
+		"fgcolor"		"TanLight"
+		"mouseinputenabled"	"0"
+
+		"pin_to_sibling"			"MapInfoBack"
+		"pin_corner_to_sibling"		"PIN_TOPLEFT"
+		"pin_to_sibling_corner"		"PIN_TOPLEFT"
+	}
+
+	"MapInfoWatchIntroKey"
+	{
+		"ControlName"	"CExLabel"
+		"fieldName"		"MapInfoWatchIntroKey"
+		"xpos"			"-4"
+		"ypos"			"0"
+		"zpos"			"3"
+		"wide"			"32"
+		"tall"			"40"
+		"visible"		"1"
+		"enabled"		"1"
+		"labelText"		"[W]"
+		"textAlignment"	"east"
+		"font"			"HudFontMedium"
+		"fgcolor"		"TanLight"
+		"mouseinputenabled"	"0"
+
+		"pin_to_sibling"			"MapInfoWatchIntro"
+		"pin_corner_to_sibling"		"PIN_TOPLEFT"
+		"pin_to_sibling_corner"		"PIN_TOPLEFT"
+	}
 }
