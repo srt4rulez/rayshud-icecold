@@ -1,0 +1,67 @@
+# rayshud-icecold
+
+A personal fork of [rayshud](https://github.com/raysfire/rayshud), a Team Fortress 2 HUD. This folder is the live install: TF2 loads these files directly from `tf/custom/rayshud`, so every edit is in the game after a reload.
+
+`.github/README.md` lists what this fork changes, why, and its known quirks. Read it first, and update it when a change is visible to players.
+
+## How we work
+
+1. Research first, then propose a plan. Don't build until the user signs off.
+2. Do one item at a time.
+3. Run the checker, then tell the user exactly how to see the change in game. They test it, because only the game shows whether a HUD change really works.
+4. After they sign off, commit, merge to `master` and push. Work on a branch until then.
+5. Confirm the GitHub check passed.
+
+`origin` is this fork, `upstream` is the original. Never push or open pull requests to `upstream` unless asked.
+
+## Testing in game
+
+- **Layout and text (`.res`):** HUD Options > Reload HUD, or `hud_reloadscheme` in the console.
+- **Colors, fonts and new images:** need a full restart. `_restart` in the console closes TF2 and opens it again.
+- **Never suggest Ctrl+Shift+Alt+R.** It crashes the game.
+
+## Checking files
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .github\scripts\check-hud.ps1
+```
+
+Takes about 30 seconds. A pass is `0 new problem(s), 3 found in total`. The 3 come from the original rayshud and are listed in `.github/scripts/known-issues.txt`. The same check runs on GitHub for every push.
+
+## Tools on this PC
+
+- Node, Python, PowerShell 7 and jq aren't installed. The `python` command is only a Microsoft Store placeholder. Use Windows PowerShell 5.1, or Bash and Perl from Git Bash.
+- If `git` or `gh` isn't found in Git Bash, run: `export PATH="$PATH:/c/Program Files/Git/cmd:/c/Program Files/GitHub CLI"`
+- To read TF2's own HUD files, use `bin/x64/vpk.exe` in the Team Fortress 2 folder on `tf/tf2_misc_dir.vpk`.
+- When a panel ignores its `.res` settings, look at how the game uses it in Valve's [source-sdk-2013](https://github.com/ValveSoftware/source-sdk-2013) (`src/game/client/tf` and `src/vgui2`). That's faster than guessing.
+
+## How HUD files behave
+
+- `#base`: when two files set the same key, the one loaded **first** wins. Subkeys merge. A missing `#base` file is ignored by the game.
+- Scheme colors: an entry in `Colors` beats one in `BaseSettings` and must be a real color. Only `BaseSettings` can point at another color name, so the accent aliases live there.
+- `pin_to_sibling` only works between panels with the same parent.
+- The game overrides some text and visibility from code. For example, it sets the Back and Watch Movie button text on the map info screen, so `[Q]` and `[W]` are separate labels in `mapinfomenu.res`.
+
+## Accent and damage colors
+
+HUD Options is the `SafeMode` panel in `resource/tools.res`.
+
+- **Colors:** `resource/scheme/accents.res` has six shades per accent, and the default (cyan). `ColorCyan`, `DarkCyan` and similar names now mean "the accent", whatever its color.
+- **Clicking a swatch** runs `cfg/rayshud/accent_<color>.cfg`, then `accent_save.cfg`. These save the choice to `tf/cfg/rayshud_accent.txt` and the marker's position to `rayshud_accent_menu.txt`. Both are outside the HUD, so updating it keeps the choice.
+- **Saving** uses the Sixense commands to empty each file and the console log to write it. It looks odd, but the console has no normal way to write a file. Keep the steps in order.
+- **Loading:** `clientscheme.res` and `sourcescheme.res` load the saved file before `accents.res`. `mainmenuoverride.res` does the same for the markers.
+- **Damage colors** work the same way through `damage_<color>.cfg` and `damage_save.cfg`, except TF2 stores the color itself and it applies instantly. The marker only follows swatch clicks, not `hud_combattext_*` typed in the console.
+
+To add an accent: add its six shades to `accents.res`, copy an `accent_<color>.cfg`, and add a swatch to `tools.res`.
+
+Change `mainmenuoverride.res` in both places: `resource/ui/` and `resource/ui/#customizations/Classic Main Menu/`.
+
+## Things that look wrong but aren't
+
+- **`BuyTint` and `SellTint` in `upgradebuypanel.res`:** hidden 1x1 images that make the + and - buttons take the accent color. The game applies the button's color to the wrong image without them.
+- **White and grey images in `materials/vgui/pve`:** the HUD tints them. To change them, edit and run `.github/scripts/make-upgrade-images.pl`, then restart TF2.
+- **`PlayerHealthFull` in `hudplayerhealth.res`:** its odd text layout is how the HUD tells full health from hurt. Don't reflow it. The comments there explain it.
+
+## Left for later
+
+- README screenshots, in `.github/screenshots`, as before and after pairs. The user takes them. For the "before" shots, temporarily switch the HUD to an older commit, then switch back.
