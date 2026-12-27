@@ -179,6 +179,10 @@
 		"wide"				"f0"
 		"tall"				"480"
 		"visible"			"0"
+
+		// Sets the screen up early. If the game does it while opening the screen,
+		// it hides the results and leaves only the backdrop.
+		"IgnoreScheme"		"1"
 	}
 
 	"WaveLossPanel"

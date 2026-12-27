@@ -10,6 +10,7 @@ My personal version of [rayshud](https://github.com/raysfire/rayshud), a Team Fo
 - **Class selection:** shows the class models, like TF2's own menu. I think it looks better and is easier to read than rayshud's version. It still uses rayshud's font and has hotkeys.
 - **MvM scoreboard:** shows the mission's difficulty above its name, which rayshud left out.
 - **MvM upgrade station:** uses deep teal cards to match the HUD, instead of TF2's brown and orange. The upgrade names and prices are also slightly smaller.
+- **MvM Mission Complete screen:** no longer opens as an empty backdrop with no way to close it. The **Done** button is now always there.
 - **Welcome, map info and movie screens:** show which key to press. Most of these shortcuts already worked, but nothing on screen told you about them. Other rayshud menus already show theirs, so now these match.
 - **Accent color:** can be changed in HUD Options, for anyone who'd like something other than cyan. The MvM upgrade station follows it too. Pick one, then click **Restart to apply**, which closes TF2 and opens it again. If you're in a match, you'll leave it.
 - **Damage color:** HUD Options now marks the one you picked.

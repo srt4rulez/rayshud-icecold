@@ -59,8 +59,11 @@ Change `mainmenuoverride.res` in both places: `resource/ui/` and `resource/ui/#c
 ## Things that look wrong but aren't
 
 - **`BuyTint` and `SellTint` in `upgradebuypanel.res`:** hidden 1x1 images that make the + and - buttons take the accent color. The game applies the button's color to the wrong image without them.
+- **`IgnoreScheme` on the MvM victory panels:** in `hudmannvsmachinestatus.res` and `mvmvictorycontainer.res`. It makes the game set these panels up before they open. Otherwise a screen size change can leave the Mission Complete screen empty. The Done button is in the container, not the panels, so it shows either way. It can't have a hotkey, because the game turns off keyboard input on this screen.
 - **White and grey images in `materials/vgui/pve`:** the HUD tints them. To change them, edit and run `.github/scripts/make-upgrade-images.pl`, then restart TF2.
 
 ## Left for later
 
+- MvM Mission Complete screen: confirm in a real match that the results panel shows and Done works, including the Mann Up loot version. With `tf_mvm_force_victory` it worked the first time, but on the next map Done couldn't be clicked. The console was also stuck, so the forced win may be the cause.
+- MvM respawn text: "Respawn in X seconds" can sit under the wave display when dead. The fix is to lower `ReinforcementsLabel` and `BuyBackLabel` in the `if_mvm` blocks of `spectatortournament.res` (the one MvM uses) and `spectator.res`. Parked because the user couldn't reproduce the overlap in a local game.
 - README screenshots, in `.github/screenshots`, as before and after pairs. The user takes them. For the "before" shots, temporarily switch the HUD to an older commit, then switch back.
