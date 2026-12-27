@@ -14,21 +14,22 @@ My personal version of [rayshud](https://github.com/raysfire/rayshud), a Team Fo
 - **MvM upgrade station:** uses deep teal cards to match the HUD, instead of TF2's brown and orange. The upgrade names and prices are also slightly smaller.
 - **MvM credits box:** says "On ground" instead of "Missed", because it counts credits you can still pick up. During a wave, red means some are gone for good.
 - **MvM Mission Complete screen:** no longer opens as an empty backdrop with no way to close it. There is always a **Done** button.
-- **Welcome, map info and movie screens:** show which key to press. Most of these shortcuts already worked, but nothing on screen told you about them. Other rayshud menus already show theirs, so now these match.
+- **Hotkeys:** are all shown the same way, like **(E) CONTINUE**. That includes the welcome, map info and movie screens, team and class selection, round info, the loadout and the store. Most of these keys already worked, but some screens never told you, and the others each showed it differently.
 - **Accent color:** can be changed in HUD Options, for anyone who'd like something other than cyan. The MvM upgrade station follows it too. Pick one, then click **Restart to apply**, which closes TF2 and opens it again. If you're in a match, you'll leave it.
 - **Damage color:** HUD Options now marks the one you picked.
 
 | Key | Action |
 | --- | --- |
-| <kbd>E</kbd> | Continue, close or skip the movie |
-| <kbd>Q</kbd> | Back |
+| <kbd>E</kbd> | Continue, close, skip the movie or edit your loadout |
+| <kbd>Q</kbd> | Back, cancel or exit the store |
 | <kbd>W</kbd> | Watch the movie |
-| <kbd>R</kbd> | Replay the movie (training only) |
+| <kbd>R</kbd> | Replay the movie (training only) or pick a random class |
+| <kbd>1</kbd> to <kbd>4</kbd> | Join BLU, RED, a random team or spectate |
 
 ## Known quirks
 
-- If you open map info after joining a team, `[Q]` still shows but does nothing. TF2 hides the Back button there, and the HUD can't hide the label with it.
-- `[W]` can also show without its button, on maps with no movie or one you haven't watched yet.
+- If you open map info after joining a team, `(Q)` still shows but does nothing. TF2 hides the Back button there, and the HUD can't hide the label with it.
+- `(W)` can also show without its button, on maps with no movie or one you haven't watched yet.
 - After **Restart to apply**, TF2 can say the coordinator isn't available and not show your rank for a few seconds, until it reconnects.
 
 ## Checking for mistakes

@@ -17,6 +17,7 @@ A personal fork of [rayshud](https://github.com/raysfire/rayshud), a Team Fortre
 ## Testing in game
 
 - **Layout and text (`.res`):** HUD Options > Reload HUD, or `hud_reloadscheme` in the console.
+- **Loadout screen:** Reload HUD doesn't refresh it, because the game builds it once and keeps it. Restart with `_restart`.
 - **Colors, fonts and new images:** need a full restart. `_restart` in the console closes TF2 and opens it again.
 - **Never suggest Ctrl+Shift+Alt+R.** It crashes the game.
 
@@ -40,7 +41,9 @@ Takes about 30 seconds. A pass is `0 new problem(s), 3 found in total`. The 3 co
 - `#base`: when two files set the same key, the one loaded **first** wins. Subkeys merge. A missing `#base` file is ignored by the game.
 - Scheme colors: an entry in `Colors` beats one in `BaseSettings` and must be a real color. Only `BaseSettings` can point at another color name, so the accent aliases live there.
 - `pin_to_sibling` only works between panels with the same parent.
-- The game overrides some text and visibility from code. For example, it sets the Back and Watch Movie button text on the map info screen, so `[Q]` and `[W]` are separate labels in `mapinfomenu.res`.
+- The game overrides some text and visibility from code. For example, it sets the Back and Watch Movie button text on the map info screen, so `(Q)` and `(W)` are separate labels in `mapinfomenu.res`.
+- Hotkeys are written `(E) CONTINUE`: key first, round brackets, capitals. An `&` before a letter makes it the hotkey. Where the label has no `&`, a hidden button such as `teambutton0SC` does the work. The page arrows and class number buttons are left as they were.
+- Play and Start Search can't have hotkeys. The game turns off keyboard input on the whole Play bar, the main menu behind it doesn't support hotkeys, and there is no console command that opens it.
 
 ## Accent and damage colors
 
