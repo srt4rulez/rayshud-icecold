@@ -72,6 +72,7 @@ Change `mainmenuoverride.res` in both places: `resource/ui/` and `resource/ui/#c
 - **`BuyTint` and `SellTint` in `upgradebuypanel.res`:** hidden 1x1 images that make the + and - buttons take the accent color. The game applies the button's color to the wrong image without them.
 - **`IgnoreScheme` on the MvM victory panels:** in `hudmannvsmachinestatus.res` and `mvmvictorycontainer.res`. It makes the game set these panels up before they open. Otherwise a screen size change can leave the Mission Complete screen empty. `BackupDoneButton` sits hidden behind the panels, and only shows if neither panel does. Done can't have a hotkey, because the game turns off keyboard input on this screen.
 - **White and grey images in `materials/vgui/pve`:** the HUD tints them. To change them, edit and run `.github/scripts/make-upgrade-images.pl`, then restart TF2.
+- **Text in the control point icons:** the A to E letters and Steel's point names are images in `materials/vgui/replay/thumbnails/cp_icons`, so font settings don't change them. To change them, edit and run `.github/scripts/make-control-point-images.ps1`, then restart TF2.
 
 ## Left for later
 
