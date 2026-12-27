@@ -60,7 +60,6 @@ Change `mainmenuoverride.res` in both places: `resource/ui/` and `resource/ui/#c
 
 - **`BuyTint` and `SellTint` in `upgradebuypanel.res`:** hidden 1x1 images that make the + and - buttons take the accent color. The game applies the button's color to the wrong image without them.
 - **White and grey images in `materials/vgui/pve`:** the HUD tints them. To change them, edit and run `.github/scripts/make-upgrade-images.pl`, then restart TF2.
-- **`PlayerHealthFull` in `hudplayerhealth.res`:** its odd text layout is how the HUD tells full health from hurt. Don't reflow it. The comments there explain it.
 
 ## Left for later
 
