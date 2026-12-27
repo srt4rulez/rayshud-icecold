@@ -319,7 +319,7 @@
 			"visible"		"0"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"AccentCyan"
+			"bgcolor_override"	"ColorCyan"
 			"PaintBackgroundType"	"0"
 		}
 

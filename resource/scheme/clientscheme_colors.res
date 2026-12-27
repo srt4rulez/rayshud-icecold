@@ -32,8 +32,6 @@ Scheme
 		"Health Hurt"				"255 153 0 255"
 
 		// MvM upgrade station (the button and dot images are in materials/vgui/pve)
-		"UpgradeCard"				"31 74 82 255"
-		"UpgradeCardDark"			"24 59 66 255"
 		"Heal Numbers"				"48 255 48 255"
 		"ItemPanelBG"				"50 50 50 255"
 		//---------------------------------------------

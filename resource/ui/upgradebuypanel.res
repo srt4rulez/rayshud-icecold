@@ -24,6 +24,7 @@
 			"textAlignment"	"center"
 			"font"			"HudFontSmallest"
 			"image"			"pve/upgrade_unowned"
+			"drawcolor"		"ColorCyan"
 			"scaleImage"	"1"
 
 			"defaultFgColor_override"	"UpgradeDefaultFg"
@@ -153,6 +154,40 @@
 		"bgcolor_override"	"UpgradeCardDark"
 	}
 
+	// TF2 doesn't apply inactivedrawcolor to these two images. Panels that share an image share
+	// its color, so these draw them in the accent color, hidden behind the icon.
+	"BuyTint"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"BuyTint"
+		"xpos"			"16"
+		"ypos"			"16"
+		"zpos"			"-2"
+		"wide"			"1"
+		"tall"			"1"
+		"visible"		"1"
+		"enabled"		"0"
+		"scaleImage"	"1"
+		"image"			"pve/buy_enabled"
+		"drawcolor"		"ColorCyan"
+	}
+
+	"SellTint"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"SellTint"
+		"xpos"			"16"
+		"ypos"			"16"
+		"zpos"			"-2"
+		"wide"			"1"
+		"tall"			"1"
+		"visible"		"1"
+		"enabled"		"0"
+		"scaleImage"	"1"
+		"image"			"pve/sell_enabled"
+		"drawcolor"		"ColorCyan"
+	}
+
 	"IncrementButton"
 	{
 		"ControlName"	"CImageButton"
@@ -173,6 +208,8 @@
 
 		"activeimage"		"pve/buy_disabled"
 		"inactiveimage"		"pve/buy_disabled"
+		"activedrawcolor"	"TanLight"
+		"inactivedrawcolor"	"ColorCyan"
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
 
@@ -207,6 +244,8 @@
 
 		"activeimage"		"pve/sell_disabled"
 		"inactiveimage"		"pve/sell_disabled"
+		"activedrawcolor"	"TanLight"
+		"inactivedrawcolor"	"ColorCyan"
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
 
