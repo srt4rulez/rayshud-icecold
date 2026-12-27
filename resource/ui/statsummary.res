@@ -12,39 +12,77 @@
 		"enabled"		"1"
 	}
 
+	// Shown for demos and replays. The game picks the image.
 	"MainBackground"
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"MainBackground"
 		"xpos"			"0"
 		"ypos"			"0"
-		"wide"			"0"
-		"tall"			"0"
-		"visible"		"0"
-		"enabled"		"0"
-		"image"			"../console/rayshud_loading"
-		"scaleImage"	"1"
-	}
-
-	"Background"
-	{
-		"ControlName"	"ImagePanel"
-		"fieldName"		"Background"
-		"xpos"			"0"
-		"ypos"			"0"
 		"wide"			"f0"
 		"tall"			"480"
 		"visible"		"1"
 		"enabled"		"1"
-		"image"			"../console/rayshud_loading"
+		"image"			""
 		"scaleImage"	"1"
 	}
 
+	// Shown when loading a map. The game picks the background and the map photo.
 	"MapInfo"
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"MapInfo"
-		"xpos"			"9999"
+		"xpos"			"0"
+		"ypos"			"0"
+		"wide"			"f0"
+		"tall"			"480"
+		"visible"		"0"
+		"enabled"		"1"
+		"bgcolor_override"	"46 43 42 255"
+
+		"Background"
+		{
+			"ControlName"	"ImagePanel"
+			"fieldName"		"Background"
+			"xpos"			"0"
+			"ypos"			"0"
+			"wide"			"640"
+			"tall"			"480"
+			"visible"		"1"
+			"enabled"		"1"
+			"image"			"stamp_background_map"
+			"scaleImage"	"1"
+		}
+
+		"MapImage"
+		{
+			"ControlName"	"ImagePanel"
+			"fieldName"		"MapImage"
+			"xpos"			"30"
+			"ypos"			"45"
+			"zpos"			"2"
+			"wide"			"300"
+			"tall"			"300"
+			"visible"		"1"
+			"enabled"		"1"
+			"image"			""
+			"scaleImage"	"1"
+		}
+
+		// The game puts its leaderboard under one of these two, so off screen hides it.
+		"Title"
+		{
+			"ControlName"	"CExLabel"
+			"fieldName"		"Title"
+			"xpos"			"9999"
+		}
+
+		"MapLeaderboardTitle"
+		{
+			"ControlName"	"CExLabel"
+			"fieldName"		"MapLeaderboardTitle"
+			"xpos"			"9999"
+		}
 	}
 
 	"OnYourWayLabel"
@@ -73,10 +111,10 @@
 		"font"			"HudFontGiantBold"
 		"labelText"		"%maplabel%"
 		"textAlignment"	"west"
-		"xpos"			"10"
-		"ypos"			"20"
+		"xpos"			"c-25"
+		"ypos"			"45"
 		"zpos"			"50"
-		"wide"			"f0"
+		"wide"			"440"
 		"tall"			"50"
 		"autoResize"	"0"
 		"pinCorner"		"0"
@@ -93,10 +131,10 @@
 		"font"			"HudFontBig"
 		"labelText"		"%maptype%"
 		"textAlignment"	"west"
-		"xpos"			"10"
-		"ypos"			"60"
+		"xpos"			"c-25"
+		"ypos"			"90"
 		"zpos"			"50"
-		"wide"			"f0"
+		"wide"			"440"
 		"tall"			"40"
 		"autoResize"	"0"
 		"pinCorner"		"0"

@@ -60,7 +60,7 @@ Change `mainmenuoverride.res` in both places: `resource/ui/` and `resource/ui/#c
 
 - The positions come from TF2's own `mainmenuoverride.res`, so compare against that when something looks off.
 - Icon buttons get their icon, command and tooltip from `resource/gamemenu.res`. The game matches them by name, including inside HUD Options, so names must be unique. That's why the minmode button is `MinmodeIconButton`.
-- The loading screen in `statsummary.res` still uses rayshud's striped image, now named `materials/console/rayshud_loading`. Don't name it `background_upward` again, or it replaces one of TF2's menu backgrounds.
+- The loading screen is `statsummary.res`. The game picks the background and map photo, and fills them in by name. `Title` and `MapLeaderboardTitle` sit off screen because the game places its leaderboard under them.
 
 ## Things that look wrong but aren't
 
