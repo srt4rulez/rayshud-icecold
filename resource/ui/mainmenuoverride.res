@@ -1,4 +1,5 @@
-#base "../../../../cfg/rayshud_accent_menu.txt"	// Marks the picked accent color. Must come first, and may not exist.
+#base "../../../../cfg/rayshud_accent_menu.txt"	// These mark the picked accent and damage colors. They must come first, and may not exist.
+#base "../../../../cfg/rayshud_damage_menu.txt"
 #base "../preload.res"
 #base "../tools.res"
 

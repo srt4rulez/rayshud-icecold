@@ -614,7 +614,7 @@
 			"visible"				"1"
 			"enabled"				"1"
 			"labelText"				"#"
-			"command"				"engine hud_combattext 1;hud_combattext_red 255;hud_combattext_green 255;hud_combattext_blue 255"
+			"command"				"engine exec rayshud/damage_white"
 			"actionsignallevel"		"2"
 			"font"					"CustomIcons"
 			"textAlignment"			"center"
@@ -644,7 +644,7 @@
 			"visible"				"1"
 			"enabled"				"1"
 			"labelText"				"#"
-			"command"				"engine hud_combattext 1;hud_combattext_red 255;hud_combattext_green 255;hud_combattext_blue 0"
+			"command"				"engine exec rayshud/damage_yellow"
 			"actionsignallevel"		"2"
 			"font"					"CustomIcons"
 			"textAlignment"			"center"
@@ -674,7 +674,7 @@
 			"visible"				"1"
 			"enabled"				"1"
 			"labelText"				"#"
-			"command"				"engine hud_combattext 1;hud_combattext_red 255;hud_combattext_green 0;hud_combattext_blue 0"
+			"command"				"engine exec rayshud/damage_red"
 			"actionsignallevel"		"2"
 			"font"					"CustomIcons"
 			"textAlignment"			"center"
@@ -704,7 +704,7 @@
 			"visible"				"1"
 			"enabled"				"1"
 			"labelText"				"#"
-			"command"				"engine hud_combattext 1;hud_combattext_red 0;hud_combattext_green 255;hud_combattext_blue 0"
+			"command"				"engine exec rayshud/damage_green"
 			"actionsignallevel"		"2"
 			"font"					"CustomIcons"
 			"textAlignment"			"center"
@@ -734,7 +734,7 @@
 			"visible"				"1"
 			"enabled"				"1"
 			"labelText"				"#"
-			"command"				"engine hud_combattext 1;hud_combattext_red 0;hud_combattext_green 255;hud_combattext_blue 255"
+			"command"				"engine exec rayshud/damage_cyan"
 			"actionsignallevel"		"2"
 			"font"					"CustomIcons"
 			"textAlignment"			"center"
@@ -764,7 +764,7 @@
 			"visible"				"1"
 			"enabled"				"1"
 			"labelText"				"#"
-			"command"				"engine hud_combattext 1;hud_combattext_red 255;hud_combattext_green 0;hud_combattext_blue 255"
+			"command"				"engine exec rayshud/damage_pink"
 			"actionsignallevel"		"2"
 			"font"					"CustomIcons"
 			"textAlignment"			"center"
@@ -783,6 +783,25 @@
 		}
 
 		//---------------
+
+		// Moved under the picked color by tf/cfg/rayshud_damage_menu.txt
+		"DamageSelected"
+		{
+			"ControlName"			"ImagePanel"
+			"fieldName"				"DamageSelected"
+			"xpos"					"0"
+			"ypos"					"1"
+			"zpos"					"17"
+			"wide"					"20"
+			"tall"					"2"
+			"visible"				"1"
+			"enabled"				"1"
+			"fillcolor"				"TanLight"
+
+			"pin_to_sibling"		"DamageRed"
+			"pin_corner_to_sibling" "PIN_TOPLEFT"
+			"pin_to_sibling_corner" "PIN_BOTTOMLEFT"
+		}
 
 		"AccentLabel"
 		{
