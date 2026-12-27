@@ -9,7 +9,7 @@ My personal version of [rayshud](https://github.com/raysfire/rayshud), a Team Fo
 - **Main menu:** uses TF2's own backgrounds, character art and layout, with rayshud's fonts, icons and colors. Buttons that rayshud adds, like the console and Reload HUD, are in a small row above the bottom right icons.
 - **Loading screen:** uses TF2's own background and map photo, with rayshud's large map name.
 - **Medic heal target:** now sits just below the crosshair. It used to be low on the screen, where it was hard to see while healing.
-- **Class selection:** shows the class models, like TF2's own menu. I think it looks better and is easier to read than rayshud's version. It still uses rayshud's font and has hotkeys.
+- **Class selection:** shows the class models, like TF2's own menu, but with the map behind them instead of the beige room and chalkboard. I think it looks better and is easier to read than rayshud's version. The class tips sit in a dark panel that's wide enough to stop long ones being cut off. It still uses rayshud's font and has hotkeys.
 - **MvM scoreboard:** shows the mission's difficulty above its name, which rayshud left out.
 - **MvM upgrade station:** uses deep teal cards to match the HUD, instead of TF2's brown and orange. The upgrade names and prices are also slightly smaller.
 - **MvM credits box:** says "On ground" instead of "Missed", because it counts credits you can still pick up. During a wave, red means some are gone for good.

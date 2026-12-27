@@ -42,6 +42,8 @@ Takes about 30 seconds. A pass is `0 new problem(s), 3 found in total`. The 3 co
 - Scheme colors: an entry in `Colors` beats one in `BaseSettings` and must be a real color. Only `BaseSettings` can point at another color name, so the accent aliases live there.
 - `pin_to_sibling` only works between panels with the same parent.
 - The game overrides some text and visibility from code. For example, it sets the Back and Watch Movie button text on the map info screen, so `(Q)` and `(W)` are separate labels in `mapinfomenu.res`.
+- On class selection, TF2's wall, floor, chalkboard and the boxes around the class pictures are one 3D model (`MenuBG`), so it's all or nothing. This fork hides it and draws its own tint and tips panel. Tip rows come from `classtipsitem.res` and have a fixed height that fits two lines, so a narrower tips list cuts long tips off. The tips scrollbar is set in `classtipslist.res`, because the game can leave it without a position at first.
+- Panel tints look weaker in game than their alpha suggests: `0 0 0 185` still lets about half the brightness through, and `0 0 0 230` about a third.
 - Hotkeys are written `(E) CONTINUE`: key first, round brackets, capitals. An `&` before a letter makes it the hotkey. Where the label has no `&`, a hidden button such as `teambutton0SC` does the work. The page arrows and class number buttons are left as they were.
 - Play and Start Search can't have hotkeys. The game turns off keyboard input on the whole Play bar, the main menu behind it doesn't support hotkeys, and there is no console command that opens it.
 

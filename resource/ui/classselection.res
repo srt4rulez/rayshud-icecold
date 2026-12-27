@@ -60,8 +60,9 @@
 		
 		"fgcolor"			"TanDark"
 		"defaultFgColor_override" "TanDark"
-		"armedFgColor_override" "TanDark"
-		"depressedFgColor_override" "TanDark"
+		"armedFgColor_override" "TanLight"
+		"depressedFgColor_override" "TanLight"
+		"selectedFgColor_override" "TanLight"
 		
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
@@ -150,9 +151,9 @@
 		
 		"fgcolor"			"TanDark"
 		"defaultFgColor_override" "TanDark"
-		"armedFgColor_override" "TanDark"
-		"depressedFgColor_override" "TanDark"
-		"selectedFgColor_override" "TanDark"
+		"armedFgColor_override" "TanLight"
+		"depressedFgColor_override" "TanLight"
+		"selectedFgColor_override" "TanLight"
 			
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
@@ -214,9 +215,9 @@
 		
 		"fgcolor"			"TanDark"
 		"defaultFgColor_override" "TanDark"
-		"armedFgColor_override" "TanDark"
-		"depressedFgColor_override" "TanDark"
-		"selectedFgColor_override" "TanDark"
+		"armedFgColor_override" "TanLight"
+		"depressedFgColor_override" "TanLight"
+		"selectedFgColor_override" "TanLight"
 		
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
@@ -278,8 +279,9 @@
 		
 		"fgcolor"			"TanDark"
 		"defaultFgColor_override" "TanDark"
-		"armedFgColor_override" "TanDark"
-		"depressedFgColor_override" "TanDark"
+		"armedFgColor_override" "TanLight"
+		"depressedFgColor_override" "TanLight"
+		"selectedFgColor_override" "TanLight"
 		
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
@@ -367,8 +369,9 @@
 		
 		"fgcolor"			"TanDark"
 		"defaultFgColor_override" "TanDark"
-		"armedFgColor_override" "TanDark"
-		"depressedFgColor_override" "TanDark"
+		"armedFgColor_override" "TanLight"
+		"depressedFgColor_override" "TanLight"
+		"selectedFgColor_override" "TanLight"
 		
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
@@ -429,8 +432,9 @@
 		
 		"fgcolor"			"TanDark"
 		"defaultFgColor_override" "TanDark"
-		"armedFgColor_override" "TanDark"
-		"depressedFgColor_override" "TanDark"
+		"armedFgColor_override" "TanLight"
+		"depressedFgColor_override" "TanLight"
+		"selectedFgColor_override" "TanLight"
 		
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
@@ -490,8 +494,9 @@
 		
 		"fgcolor"			"TanDark"
 		"defaultFgColor_override" "TanDark"
-		"armedFgColor_override" "TanDark"
-		"depressedFgColor_override" "TanDark"
+		"armedFgColor_override" "TanLight"
+		"depressedFgColor_override" "TanLight"
+		"selectedFgColor_override" "TanLight"
 		
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
@@ -580,8 +585,9 @@
 		
 		"fgcolor"			"TanDark"
 		"defaultFgColor_override" "TanDark"
-		"armedFgColor_override" "TanDark"
-		"depressedFgColor_override" "TanDark"
+		"armedFgColor_override" "TanLight"
+		"depressedFgColor_override" "TanLight"
+		"selectedFgColor_override" "TanLight"
 		
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
@@ -643,8 +649,9 @@
 		
 		"fgcolor"			"TanDark"
 		"defaultFgColor_override" "TanDark"
-		"armedFgColor_override" "TanDark"
-		"depressedFgColor_override" "TanDark"
+		"armedFgColor_override" "TanLight"
+		"depressedFgColor_override" "TanLight"
+		"selectedFgColor_override" "TanLight"
 		
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
@@ -706,8 +713,9 @@
 		
 		"fgcolor"			"TanDark"
 		"defaultFgColor_override" "TanDark"
-		"armedFgColor_override" "TanDark"
-		"depressedFgColor_override" "TanDark"
+		"armedFgColor_override" "TanLight"
+		"depressedFgColor_override" "TanLight"
+		"selectedFgColor_override" "TanLight"
 		
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
@@ -828,31 +836,82 @@
 	{
 		"ControlName"	"CModelPanel"
 		"fieldName"		"MenuBG"
+		"xpos"			"9999"
+		"visible"		"0"
+	}
+
+	"MapTint"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"MapTint"
 		"xpos"			"0"
 		"ypos"			"0"
-		"zpos"			"0"		
+		"zpos"			"0"
 		"wide"			"f0"
 		"tall"			"480"
-		"autoResize"	"0"
-		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
-		"fov"			"16"
-		
-		"model"
-		{
-			"modelname"	"models/vgui/UI_class01.mdl"
-			"skin"		"0"
-			"angles_x" "0"
-			"angles_y" "180"
-			"angles_z" "0"
-			"origin_x" "365"
-			"origin_x$_disabled_" "415"
-			"origin_x$_disabled_" "380"
-			"origin_y" "0"
-			"origin_z" "-40"
-		}
-	}	
+		"fillcolor"		"0 0 0 185"
+	}
+
+	"ClassBar"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"ClassBar"
+		"xpos"			"0"
+		"ypos"			"0"
+		"zpos"			"1"
+		"wide"			"f0"
+		"tall"			"111"
+		"visible"		"1"
+		"enabled"		"1"
+		"fillcolor"		"0 0 0 215"
+	}
+
+	"TipsBackground"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"TipsBackground"
+		"xpos"			"c-12"
+		"ypos"			"125"
+		"zpos"			"1"
+		"wide"			"306"
+		"tall"			"180"
+		"visible"		"1"
+		"enabled"		"1"
+		"fillcolor"		"0 0 0 200"
+	}
+
+	"TipsLine"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"TipsLine"
+		"xpos"			"c-12"
+		"ypos"			"125"
+		"zpos"			"2"
+		"wide"			"306"
+		"tall"			"2"
+		"visible"		"1"
+		"enabled"		"1"
+		"fillcolor"		"ColorCyan"
+	}
+
+	"TipsTitle"
+	{
+		"ControlName"	"CExLabel"
+		"fieldName"		"TipsTitle"
+		"xpos"			"c4"
+		"ypos"			"133"
+		"zpos"			"7"
+		"wide"			"200"
+		"tall"			"20"
+		"visible"		"1"
+		"enabled"		"1"
+		"labelText"		"TIPS"
+		"textAlignment"	"west"
+		"font"			"HudFontMediumSmall"
+		"fgcolor"		"TanLight"
+	}
 
 	"Hint"
 	{	
@@ -900,8 +959,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"tabPosition"	"0"	
-		"image"			"loadout_bottom_gradient"
-		"tileImage"		"1"
+		"fillcolor"		"0 0 0 215"
 		"PaintBackgroundType"	"0"
 	}		
 	
@@ -1647,11 +1705,11 @@
 	{
 		"ControlName"	"CTFClassTipsPanel"
 		"fieldName"		"ClassTipsPanel"
-		"xpos"			"c28"
-		"ypos"			"c-84"
+		"xpos"			"c0"
+		"ypos"			"157"
 		"zpos"			"7"
-		"wide"			"235"
-		"tall"			"165"
+		"wide"			"284"
+		"tall"			"134"
 		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"1"
