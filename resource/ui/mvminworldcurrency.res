@@ -23,14 +23,14 @@
 		"xpos"				"4"
 		"ypos"				"0"
 		"zpos"				"3"
-		"wide"				"50"
+		"wide"				"64"
 		"tall"				"20"
 		"visible"			"1"
 		"enabled"			"1"
 		"textAlignment"		"west"
 		"allcaps"			"1"
 		"fgcolor"			"TanLight"
-		"labelText"			"#TF_PVE_Missed"
+		"labelText"			"On ground"
 	}
 
 	"CurrencyGood"

@@ -51,7 +51,7 @@
 		"wide"					"106"
 		"tall"					"25"
 		"autoResize"			"0"
-		"visible"				"0"
+		"visible"				"1"
 		"enabled"				"1"
 		"tabPosition"			"0"
 		"labelText"				"#DoneButton"

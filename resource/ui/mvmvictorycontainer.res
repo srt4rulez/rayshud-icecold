@@ -101,15 +101,15 @@
 		"IgnoreScheme"		"1"
 	}
 
-	// One Done button for both results panels. The panels hide their own, so this is still
-	// here to close the screen if the game shows it without a panel.
-	"DoneButton"
+	// A backup in case the game shows this screen without a results panel.
+	// Otherwise it sits hidden behind the panel, which has its own Done button.
+	"BackupDoneButton"
 	{
 		"ControlName"			"CExImageButton"
-		"fieldName"				"DoneButton"
-		"xpos"					"c175"
-		"ypos"					"392"
-		"zpos"					"300"
+		"fieldName"				"BackupDoneButton"
+		"xpos"					"c-53"
+		"ypos"					"200"
+		"zpos"					"-1"
 		"wide"					"106"
 		"tall"					"25"
 		"visible"				"1"

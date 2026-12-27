@@ -171,13 +171,13 @@
 	{
 		"ControlName"	"CExImageButton"
 		"fieldName"		"DoneButton"
-		"xpos"			"-8"
-		"ypos"			"10"
+		"xpos"			"c157"
+		"ypos"			"338"
 		"zpos"			"100"
 		"wide"			"106"
 		"tall"			"25"
 		"autoResize"	"0"
-		"visible"		"0"
+		"visible"		"1"
 		"enabled"		"1"
 		"tabPosition"	"0"
 		"labelText"		"#DoneButton"
@@ -191,9 +191,5 @@
 		
 		"image_drawcolor"	"235 226 202 255"
 		"Command"		"done"
-
-		"pin_to_sibling"               "StatsContainer"
-		"pin_corner_to_sibling"        "1"          
-		"pin_to_sibling_corner"        "3" 
 	}
 }
