@@ -54,7 +54,13 @@ HUD Options is the `SafeMode` panel in `resource/tools.res`.
 
 To add an accent: add its six shades to `accents.res`, copy an `accent_<color>.cfg`, and add a swatch to `tools.res`.
 
-Change `mainmenuoverride.res` in both places: `resource/ui/` and `resource/ui/#customizations/Classic Main Menu/`.
+Change `mainmenuoverride.res` in both places: `resource/ui/` and `resource/ui/#customizations/Classic Main Menu/`. The two are identical, so edit the first and copy it over the second.
+
+## Main menu
+
+- The positions come from TF2's own `mainmenuoverride.res`, so compare against that when something looks off.
+- Icon buttons get their icon, command and tooltip from `resource/gamemenu.res`. The game matches them by name, including inside HUD Options, so names must be unique. That's why the minmode button is `MinmodeIconButton`.
+- The loading screen in `statsummary.res` still uses rayshud's striped image, now named `materials/console/rayshud_loading`. Don't name it `background_upward` again, or it replaces one of TF2's menu backgrounds.
 
 ## Things that look wrong but aren't
 

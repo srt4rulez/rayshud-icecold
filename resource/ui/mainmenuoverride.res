@@ -180,19 +180,61 @@
 		{
 			"image"		"../console/title_fullmoon_widescreen"
 		}
+
+		"if_halloween_0"
+		{
+			"image"		"../console/title_team_halloween2011_widescreen"
+		}
+
+		"if_halloween_1"
+		{
+			"image"		"../console/title_team_halloween2012_widescreen"
+		}
+
+		"if_halloween_2"
+		{
+			"image"		"../console/title_team_halloween2013_widescreen"
+		}
+
+		"if_halloween_3"
+		{
+			"image"		"../console/title_team_halloween2014_widescreen"
+		}
+
+		"if_halloween_4"
+		{
+			"image"		"../console/title_team_halloween2015_widescreen"
+		}
+
+		"if_halloween_5"
+		{
+			"image"		"../console/title_scream_fortress_2017_widescreen"
+		}
+
+		"if_christmas_0"
+		{
+			"image"		"../console/background_xmas2020_widescreen"
+		}
+
+		"if_christmas_1"
+		{
+			"image"		"../console/background_xmas2023_widescreen"
+		}
 	}
 
 	"TFLogoImage"
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"TFLogoImage"
-		"xpos"			"86"
-		"ypos"			"35"
-		"wide"			"180"
-		"tall"			"46"
-		"visible"		"0"
+		"zpos"		"1"
+		"mouseinputenabled"		"0"
+		"xpos"			"c-290"
+		"ypos"			"32"
+		"wide"			"256"
+		"tall"			"64"
+		"visible"		"1"
 		"enabled"		"1"
-		"image"			"replay/thumbnails/main_menu_logo"
+		"image"			"../logo/new_tf2_logo"
 		"scaleImage"	"1"
 	}
 	
@@ -201,7 +243,7 @@
 		"ControlName"		"ImagePanel"
 		"fieldName"			"TFCharacterImage"
 		"xpos"				"c-250"
-		"ypos"				"9999"
+		"ypos"				"-80"
 		"zpos"				"-99"
 		"wide"				"600"
 		"tall"				"600"
@@ -221,7 +263,7 @@
 		"tall"			"25"
 		"autoResize"	"0"
 		"pinCorner"		"3"
-		"visible"		"1"
+		"visible"		"0"
 		"enabled"		"1"
 		"tabPosition"	"0"
 		"labelText"		"rayshud"
@@ -248,8 +290,8 @@
 	{
 		"ControlName"	"CPvPRankPanel"
 		"fieldName"		"RankModelPanel"
-		"xpos"			"140"
-		"ypos"			"cs-0.5-15"
+		"xpos"			"c-180"
+		"ypos"			"cs-0.5-121"
 		"zpos"			"0"
 		"wide"			"170"
 		"tall"			"800"
@@ -264,8 +306,8 @@
 	{
 		"ControlName"	"CExImageButton"
 		"fieldName"		"CycleRankTypeButton"
-		"xpos"			"270"
-		"ypos"			"cs-0.5-33"
+		"xpos"			"c-50"
+		"ypos"			"cs-0.5-139"
 		"wide"			"15"
 		"tall"			"15"
 		"autoResize"	"0"
@@ -312,8 +354,8 @@
 	{
 		"ControlName"	"CPvPRankPanel"
 		"fieldName"		"RankPanel"
-		"xpos"			"30"
-		"ypos"			"205"
+		"xpos"			"c-290"
+		"ypos"			"99"
 		"zpos"			"0"
 		"wide"			"170"
 		"tall"			"50"
@@ -329,8 +371,8 @@
 	{
 		"ControlName"		"Label"
 		"fieldName"			"NoGCMessage"
-		"xpos"				"30"
-		"ypos"				"200"
+		"xpos"				"c-290"
+		"ypos"				"94"
 		"zpos"				"99"
 		"wide"				"260"
 		"tall"				"70"
@@ -352,8 +394,8 @@
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"NoGCImage"
-		"xpos"			"220"
-		"ypos"			"220"
+		"xpos"			"c-100"
+		"ypos"			"114"
 		"zpos"			"99"
 		"wide"			"45"
 		"tall"			"45"
@@ -368,11 +410,11 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"RankBorder"
-		"xpos"			"30"
-		"ypos"			"57"
+		"xpos"			"c-290"
+		"ypos"			"94"
 		"zpos"			"-55"
 		"wide"			"260"
-		"tall"			"198"
+		"tall"			"60"
 		"visible"		"0"
 		"PaintBackgroundType"	"2"
 		"border"		"MainMenuBGBorder"
@@ -438,24 +480,25 @@
 	{
 		"ControlName"		"EditablePanel"
 		"fieldName"			"Notifications_ShowButtonPanel"
-		"xpos"				"rs1-10"
-		"ypos"				"45"
+		"PaintBackgroundType"		"2"
+		"xpos"				"c192"
+		"ypos"				"32"
 		"zpos"				"0"
-		"wide"				"20"
-		"tall"				"20"
+		"wide"				"24"
+		"tall"				"24"
 		"autoResize"		"0"
 		"pinCorner"			"3"
 		"visible"			"1"
 		"enabled"			"1"
 		"tabPosition"		"0"
-		"bgcolor_override"	"Transparent"
+		"bgcolor_override"	"25 25 25 168"
 
 		"Notifications_ShowButtonPanel_SB"
 		{
 			"ControlName"		"CExImageButton"
 			"fieldName"			"Notifications_ShowButtonPanel_SB"
-			"xpos"				"0"
-			"ypos"				"0"
+			"xpos"				"2"
+			"ypos"				"2"
 			"wide"				"20"
 			"tall"				"20"
 			"autoResize"		"0"
@@ -482,16 +525,13 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"ReloadHUDButton"
-		"xpos"			"0"
-		"ypos"			"0"
-		"zpos"			"1"
+		"xpos"			"c215"
+		"ypos"			"391"
+		"zpos"			"12"
 		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
 
-		"pin_to_sibling"			"Notifications_ShowButtonPanel"
-		"pin_corner_to_sibling" 	"PIN_TOPLEFT"
-		"pin_to_sibling_corner" 	"PIN_BOTTOMLEFT"
 
 		"SubButton"
 		{
@@ -523,16 +563,13 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"ShowToolsButton"
-		"xpos"			"0"
-		"ypos"			"0"
-		"zpos"			"1"
+		"xpos"			"c240"
+		"ypos"			"391"
+		"zpos"			"12"
 		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
 
-		"pin_to_sibling"			"ReloadHUDButton"
-		"pin_corner_to_sibling" 	"PIN_TOPLEFT"
-		"pin_to_sibling_corner" 	"PIN_BOTTOMLEFT"
 
 		"SubButton"
 		{
@@ -564,23 +601,22 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"MOTD_ShowButtonPanel"
-		"xpos"			"0"
-		"ypos"			"0"
+		"bgcolor_override"		"25 25 25 168"
+		"PaintBackgroundType"		"2"
+		"xpos"			"c272"
+		"ypos"			"32"
 		"zpos"			"1"
-		"wide"			"20"
-		"tall"			"20"
+		"wide"			"24"
+		"tall"			"24"
 		"visible"		"1"
 
-		"pin_to_sibling"			"ShowToolsButton"
-		"pin_corner_to_sibling" 	"PIN_TOPLEFT"
-		"pin_to_sibling_corner" 	"PIN_BOTTOMLEFT"
 
 		"SubButton"
 		{
 			"ControlName"		"CExImageButton"
 			"fieldName"			"SubButton"
-			"xpos"				"0"
-			"ypos"				"0"
+			"xpos"				"2"
+			"ypos"				"2"
 			"wide"				"20"
 			"tall"				"20"
 			"autoResize"		"0"
@@ -605,24 +641,23 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"QuestLogButton"
-		"xpos"			"0"
-		"ypos"			"0"
+		"bgcolor_override"		"25 25 25 168"
+		"PaintBackgroundType"		"2"
+		"xpos"			"c232"
+		"ypos"			"32"
 		"zpos"			"1"
-		"wide"			"20"
-		"tall"			"20"
+		"wide"			"24"
+		"tall"			"24"
 		"visible"		"1"
 		"enabled"		"1"
 
-		"pin_to_sibling"			"MOTD_ShowButtonPanel"
-		"pin_corner_to_sibling" 	"PIN_TOPLEFT"
-		"pin_to_sibling_corner" 	"PIN_BOTTOMLEFT"
 
 		"SubButton"
 		{
 			"ControlName"		"CExImageButton"
 			"fieldName"			"SubButton"
-			"xpos"				"0"
-			"ypos"				"0"
+			"xpos"				"2"
+			"ypos"				"2"
 			"wide"				"20"
 			"tall"				"20"
 			"autoResize"		"0"
@@ -647,16 +682,13 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"HomeServerButton"
-		"xpos"			"0"
-		"ypos"			"0"
-		"zpos"			"1"
+		"xpos"			"c165"
+		"ypos"			"391"
+		"zpos"			"12"
 		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
 
-		"pin_to_sibling"			"QuestLogButton"
-		"pin_corner_to_sibling" 	"PIN_TOPLEFT"
-		"pin_to_sibling_corner" 	"PIN_BOTTOMLEFT"
 
 		"SubButton"
 		{
@@ -688,8 +720,8 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"MOTD_Panel"
-		"xpos"			"r340"
-		"ypos"			"100"
+		"xpos"			"c5"
+		"ypos"			"65"
 		"zpos"			"100"
 		"wide"			"300"
 		"tall"			"350"
@@ -1026,8 +1058,8 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"Notifications_Panel"
-		"xpos"			"r250"
-		"ypos"			"45"
+		"xpos"			"c0"
+		"ypos"			"102"
 		"zpos"			"100"
 		"wide"			"210"
 		"tall"			"80"
@@ -1128,8 +1160,8 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"FriendsContainer"
-		"xpos"			"40"
-		"ypos"			"270"
+		"xpos"			"c-280"
+		"ypos"			"260"
 		"zpos"			"5"
 		"wide"			"260"
 		"tall"			"150"
@@ -1249,7 +1281,7 @@
 		"ControlName"		"CExImageButton"
 		"fieldName"			"VersionLabel"
 		"font"				"HudFontSmallest"
-		"labelText"			"v2026.0111"
+		"labelText"			"rayshud v2026.0111"
 		"xpos"				"0"
 		"ypos"				"r13"
 		"zpos"				"1"
@@ -1272,18 +1304,18 @@
 	{
 		"ControlName"	"CExImageButton"
 		"fieldName"		"CharacterSetupButton"
-		"xpos"			"30"
-		"ypos"			"82"
+		"xpos"			"c-288"
+		"ypos"			"436"
 		"zpos"			"11"
-		"wide"			"260"
-		"tall"			"20"
+		"wide"			"100"
+		"tall"			"26"
 		"visible"		"1"
 		"enabled"		"1"
 		"labeltext"		"#MMenu_CharacterSetup"
 		"command"		"engine open_charinfo"
 		"font"			"HudFontSmallishBold"
-		"textAlignment"	"west"
-		"textinsetx"	"25"
+		"textAlignment"	"center"
+		"textinsetx"	"0"
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
 
@@ -1301,18 +1333,18 @@
 	{
 		"ControlName"	"CExImageButton"
 		"fieldName"		"GeneralStoreButton"
-		"xpos"			"0"
-		"ypos"			"0"
+		"xpos"			"c-165"
+		"ypos"			"436"
 		"zpos"			"11"
-		"wide"			"260"
-		"tall"			"20"
+		"wide"			"100"
+		"tall"			"26"
 		"visible"		"1"
 		"enabled"		"1"
-		"labeltext"		"#StoreTitle"
+		"labeltext"		"#MMenu_Shop"
 		"command" 		"engine open_store"
 		"font"			"HudFontSmallishBold"
-		"textAlignment"	"west"
-		"textinsetx"	"25"
+		"textAlignment"	"center"
+		"textinsetx"	"0"
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"
 
@@ -1325,153 +1357,162 @@
 		"defaultBgColor_override" 	"Transparent"
 		"armedBgColor_override" 	"25 25 25 148"
 		
-		"pin_to_sibling"			"CharacterSetupButton"
-		"pin_corner_to_sibling" 	"PIN_TOPLEFT"
-		"pin_to_sibling_corner" 	"PIN_BOTTOMLEFT"
 	}
 
 	"SteamWorkshopButton"
 	{
-		"ControlName"	"CExImageButton"
+		"ControlName"	"EditablePanel"
 		"fieldName"		"SteamWorkshopButton"
-		"xpos"			"0"
-		"ypos"			"0"
-		"zpos"			"11"
-		"wide"			"260"
+		"xpos"			"c215"
+		"ypos"			"439"
+		"zpos"			"12"
+		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
-		"enabled"		"1"
-		"AllCaps"		"1"
-		"labeltext"		"#MMenu_SteamWorkshop"
-		"command"		"engine OpenSteamWorkshopDialog"
-		"font"			"HudFontSmallishBold"
-		"textAlignment"	"west"
-		"textinsetx"	"25"
-		"sound_depressed"	"UI/buttonclick.wav"
-		"sound_released"	"UI/buttonclickrelease.wav"
 
-		"border_default"	"NoBorder"
-		"border_armed"		"MainMenuTabs"
-
-		"defaultFgColor_override" 	"TanLight"
-		"armedFgColor_override" 	"ColorCyan"
-
-		"defaultBgColor_override" 	"Transparent"
-		"armedBgColor_override" 	"25 25 25 148"
-		
-		"pin_to_sibling"			"GeneralStoreButton"
-		"pin_corner_to_sibling" 	"PIN_TOPLEFT"
-		"pin_to_sibling_corner" 	"PIN_BOTTOMLEFT"
+		"SubButton"
+		{
+			"ControlName"	"CExImageButton"
+			"fieldName"		"SubButton"
+			"xpos"			"0"
+			"ypos"			"0"
+			"wide"			"20"
+			"tall"			"20"
+			"autoResize"	"0"
+			"pinCorner"		"3"
+			"visible"		"1"
+			"enabled"		"1"
+			"tabPosition"	"0"
+			"font"			"CustomIcons"
+			"use_proportional_insets" "1"
+			"textAlignment"	"center"
+			"default"		"1"
+			"actionsignallevel" "2"
+			"paintbackground"	"0"
+			"paintborder"		"0"
+			"sound_depressed"	"UI/buttonclick.wav"
+			"sound_released"	"UI/buttonclickrelease.wav"
+			"armedFgColor_override"		"ColorCyan"
+		}
 	}
 
 	"SettingButton"
 	{
-		"ControlName"	"CExImageButton"
+		"ControlName"	"EditablePanel"
 		"fieldName"		"SettingButton"
-		"xpos"			"0"
-		"ypos"			"0"
-		"zpos"			"11"
-		"wide"			"260"
+		"xpos"			"c115"
+		"ypos"			"439"
+		"zpos"			"12"
+		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
-		"enabled"		"1"
-		"AllCaps"		"1"
-		"labeltext"		"#MMenu_Tooltip_Options"
-		"command"		"OpenOptionsDialog"
-		"font"			"HudFontSmallishBold"
-		"textAlignment"	"west"
-		"textinsetx"	"25"
-		"sound_depressed"	"UI/buttonclick.wav"
-		"sound_released"	"UI/buttonclickrelease.wav"
 
-		"border_default"	"NoBorder"
-		"border_armed"		"MainMenuTabs"
-
-		"defaultFgColor_override" 	"TanLight"
-		"armedFgColor_override" 	"ColorCyan"
-
-		"defaultBgColor_override" 	"Transparent"
-		"armedBgColor_override" 	"25 25 25 148"
-		
-		"pin_to_sibling"			"SteamWorkshopButton"
-		"pin_corner_to_sibling" 	"PIN_TOPLEFT"
-		"pin_to_sibling_corner" 	"PIN_BOTTOMLEFT"
+		"SubButton"
+		{
+			"ControlName"	"CExImageButton"
+			"fieldName"		"SubButton"
+			"xpos"			"0"
+			"ypos"			"0"
+			"wide"			"20"
+			"tall"			"20"
+			"autoResize"	"0"
+			"pinCorner"		"3"
+			"visible"		"1"
+			"enabled"		"1"
+			"tabPosition"	"0"
+			"font"			"CustomIcons"
+			"use_proportional_insets" "1"
+			"textAlignment"	"center"
+			"default"		"1"
+			"actionsignallevel" "2"
+			"paintbackground"	"0"
+			"paintborder"		"0"
+			"sound_depressed"	"UI/buttonclick.wav"
+			"sound_released"	"UI/buttonclickrelease.wav"
+			"armedFgColor_override"		"ColorCyan"
+		}
 	}
 
 	"AdvSettingsButton"
 	{
-		"ControlName"	"CExImageButton"
+		"ControlName"	"EditablePanel"
 		"fieldName"		"AdvSettingsButton"
-		"xpos"			"0"
-		"ypos"			"0"
-		"zpos"			"11"
-		"wide"			"260"
+		"xpos"			"c140"
+		"ypos"			"439"
+		"zpos"			"12"
+		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
-		"enabled"		"1"
-		"AllCaps"		"1"
-		"labeltext"		"#MMenu_Tooltip_AdvOptions"
-		"command"		"OpenTF2Options"
-		"font"			"HudFontSmallishBold"
-		"textAlignment"	"west"
-		"textinsetx"	"25"
-		"sound_depressed"	"UI/buttonclick.wav"
-		"sound_released"	"UI/buttonclickrelease.wav"
 
-		"border_default"	"NoBorder"
-		"border_armed"		"MainMenuTabs"
-
-		"defaultFgColor_override" 	"TanLight"
-		"armedFgColor_override" 	"ColorCyan"
-
-		"defaultBgColor_override" 	"Transparent"
-		"armedBgColor_override" 	"25 25 25 148"
-		
-		"pin_to_sibling"			"SettingButton"
-		"pin_corner_to_sibling" 	"PIN_TOPLEFT"
-		"pin_to_sibling_corner" 	"PIN_BOTTOMLEFT"
+		"SubButton"
+		{
+			"ControlName"	"CExImageButton"
+			"fieldName"		"SubButton"
+			"xpos"			"0"
+			"ypos"			"0"
+			"wide"			"20"
+			"tall"			"20"
+			"autoResize"	"0"
+			"pinCorner"		"3"
+			"visible"		"1"
+			"enabled"		"1"
+			"tabPosition"	"0"
+			"font"			"CustomIcons"
+			"use_proportional_insets" "1"
+			"textAlignment"	"center"
+			"default"		"1"
+			"actionsignallevel" "2"
+			"paintbackground"	"0"
+			"paintborder"		"0"
+			"sound_depressed"	"UI/buttonclick.wav"
+			"sound_released"	"UI/buttonclickrelease.wav"
+			"armedFgColor_override"		"ColorCyan"
+		}
 	}
 
-	"MinmodeToggle"
+	"MinmodeIconButton"
 	{
-		"ControlName"	"CExImageButton"
-		"fieldName"		"MinmodeToggle"
-		"xpos"			"0"
-		"ypos"			"0"
-		"zpos"			"11"
-		"wide"			"260"
+		"ControlName"	"EditablePanel"
+		"fieldName"		"MinmodeIconButton"
+		"xpos"			"c265"
+		"ypos"			"391"
+		"zpos"			"12"
+		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
-		"enabled"		"1"
-		"AllCaps"		"1"
-		"labeltext"		"MINMODE TOGGLE"
-		"command"		"engine incrementvar cl_hud_minmode 0 1 1"
-		"font"			"HudFontSmallishBold"
-		"textAlignment"	"west"
-		"textinsetx"	"25"
-		"sound_depressed"	"UI/buttonclick.wav"
-		"sound_released"	"UI/buttonclickrelease.wav"
 
-		"border_default"	"NoBorder"
-		"border_armed"		"MainMenuTabs"
-
-		"defaultFgColor_override" 	"TanLight"
-		"armedFgColor_override" 	"ColorCyan"
-
-		"defaultBgColor_override" 	"Transparent"
-		"armedBgColor_override" 	"25 25 25 148"
-		
-		"pin_to_sibling"			"AdvSettingsButton"
-		"pin_corner_to_sibling" 	"PIN_TOPLEFT"
-		"pin_to_sibling_corner" 	"PIN_BOTTOMLEFT"
+		"SubButton"
+		{
+			"ControlName"	"CExImageButton"
+			"fieldName"		"SubButton"
+			"xpos"			"0"
+			"ypos"			"0"
+			"wide"			"20"
+			"tall"			"20"
+			"autoResize"	"0"
+			"pinCorner"		"3"
+			"visible"		"1"
+			"enabled"		"1"
+			"tabPosition"	"0"
+			"font"			"CustomIcons"
+			"use_proportional_insets" "1"
+			"textAlignment"	"center"
+			"default"		"1"
+			"actionsignallevel" "2"
+			"paintbackground"	"0"
+			"paintborder"		"0"
+			"sound_depressed"	"UI/buttonclick.wav"
+			"sound_released"	"UI/buttonclickrelease.wav"
+			"armedFgColor_override"		"ColorCyan"
+		}
 	}
 
 	"AchievementsButton"
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"AchievementsButton"
-		"xpos"			"110"
-		"ypos"			"62"
+		"xpos"			"c165"
+		"ypos"			"439"
 		"zpos"			"12"
 		"wide"			"20"
 		"tall"			"20"
@@ -1507,16 +1548,13 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"ReplayButton"
-		"xpos"			"20"
-		"ypos"			"0"
+		"xpos"			"c240"
+		"ypos"			"439"
 		"zpos"			"12"
 		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
 
-		"pin_to_sibling"			"AchievementsButton"
-		"pin_corner_to_sibling" 	"PIN_TOPRIGHT"
-		"pin_to_sibling_corner" 	"PIN_TOPRIGHT"
 
 		"SubButton"
 		{
@@ -1548,16 +1586,13 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"ReportBugButton"
-		"xpos"			"20"
-		"ypos"			"0"
+		"xpos"			"c265"
+		"ypos"			"439"
 		"zpos"			"12"
 		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
 
-		"pin_to_sibling"			"ReplayButton"
-		"pin_corner_to_sibling" 	"PIN_TOPRIGHT"
-		"pin_to_sibling_corner" 	"PIN_TOPRIGHT"
 
 		"SubButton"
 		{
@@ -1589,16 +1624,13 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"TrainingModeButton"
-		"xpos"			"20"
-		"ypos"			"0"
+		"xpos"			"c115"
+		"ypos"			"391"
 		"zpos"			"12"
 		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
 
-		"pin_to_sibling"		"ReportBugButton"
-		"pin_corner_to_sibling" "PIN_TOPRIGHT"
-		"pin_to_sibling_corner" "PIN_TOPRIGHT"
 
 		"SubButton"
 		{
@@ -1630,16 +1662,13 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"CreateServerButton"
-		"xpos"			"20"
-		"ypos"			"0"
+		"xpos"			"c140"
+		"ypos"			"391"
 		"zpos"			"12"
 		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
 
-		"pin_to_sibling"		"TrainingModeButton"
-		"pin_corner_to_sibling" "PIN_TOPRIGHT"
-		"pin_to_sibling_corner" "PIN_TOPRIGHT"
 
 		"SubButton"
 		{
@@ -1671,16 +1700,13 @@
 	{
 		"ControlName"	"EditablePanel"
 		"FieldName"		"ConsoleButton"
-		"xpos"			"20"
-		"ypos"			"0"
+		"xpos"			"c190"
+		"ypos"			"391"
 		"zpos"			"12"
 		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
 
-		"pin_to_sibling"			"CreateServerButton"
-		"pin_corner_to_sibling" 	"PIN_TOPRIGHT"
-		"pin_to_sibling_corner" 	"PIN_TOPRIGHT"
 
 		"SubButton"
 		{
@@ -1712,16 +1738,13 @@
 	{
 		"ControlName"	"EditablePanel"
 		"FieldName"		"CoachPlayersButton"
-		"xpos"			"20"
-		"ypos"			"0"
+		"xpos"			"c190"
+		"ypos"			"439"
 		"zpos"			"12"
 		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
 
-		"pin_to_sibling"			"ConsoleButton"
-		"pin_corner_to_sibling" 	"PIN_TOPRIGHT"
-		"pin_to_sibling_corner" 	"PIN_TOPRIGHT"
 
 		"SubButton"
 		{
@@ -1753,16 +1776,13 @@
 	{
 		"ControlName"	"EditablePanel"
 		"FieldName"		"RequestCoachButton"
-		"xpos"			"20"
-		"ypos"			"0"
+		"xpos"			"c22"
+		"ypos"			"439"
 		"zpos"			"12"
 		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
 
-		"pin_to_sibling"			"CoachPlayersButton"
-		"pin_corner_to_sibling" 	"PIN_TOPRIGHT"
-		"pin_to_sibling_corner" 	"PIN_TOPRIGHT"
 
 		"SubButton"
 		{
@@ -1794,16 +1814,13 @@
 	{
 		"ControlName"	"EditablePanel"
 		"FieldName"		"CallVoteButton"
-		"xpos"			"0"
-		"ypos"			"20"
+		"xpos"			"c-24"
+		"ypos"			"439"
 		"zpos"			"12"
 		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
 
-		"pin_to_sibling"			"HomeServerButton"
-		"pin_corner_to_sibling"		"PIN_BOTTOMLEFT"
-		"pin_to_sibling_corner"		"PIN_BOTTOMLEFT"
 
 		"SubButton"
 		{
@@ -1835,16 +1852,13 @@
 	{
 		"ControlName"	"EditablePanel"
 		"FieldName"		"MutePlayersButton"
-		"xpos"			"0"
-		"ypos"			"20"
+		"xpos"			"c-1"
+		"ypos"			"439"
 		"zpos"			"12"
 		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
 
-		"pin_to_sibling"			"CallVoteButton"
-		"pin_corner_to_sibling"		"PIN_BOTTOMLEFT"
-		"pin_to_sibling_corner"		"PIN_BOTTOMLEFT"
 
 		"SubButton"
 		{
@@ -1876,16 +1890,13 @@
 	{
 		"ControlName"	"EditablePanel"
 		"FieldName"		"ReportPlayerButton"
-		"xpos"			"0"
-		"ypos"			"20"
+		"xpos"			"c-47"
+		"ypos"			"439"
 		"zpos"			"12"
 		"wide"			"20"
 		"tall"			"20"
 		"visible"		"1"
 
-		"pin_to_sibling"			"MutePlayersButton"
-		"pin_corner_to_sibling"		"PIN_BOTTOMLEFT"
-		"pin_to_sibling_corner"		"PIN_BOTTOMLEFT"
 
 		"SubButton"
 		{
@@ -2013,11 +2024,11 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"BGPanel1"
-		"xpos"			"30"
-		"ypos"			"57"
+		"xpos"			"c-290"
+		"ypos"			"94"
 		"zpos"			"-55"
 		"wide"			"260"
-		"tall"			"370"
+		"tall"			"60"
 		"visible"		"1"
 		"bgcolor_override"	"25 25 25 168"
 		"PaintBackgroundType"	"2"
@@ -2027,15 +2038,45 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"BGPanel2"
-		"xpos"			"72"
-		"ypos"			"0"
-		"zpos"			"-66"
-		"wide"			"205"
-		"tall"			"f0"
-		"visible"		"0"
+		"xpos"			"c-290"
+		"ypos"			"255"
+		"zpos"			"-55"
+		"wide"			"260"
+		"tall"			"160"
+		"visible"		"1"
 		"enabled"		"1"
-		"bgcolor_override"		"ColorCyan"
+		"bgcolor_override"		"25 25 25 168"
 		"PaintBackgroundType"	"2"
+	}
+
+	// Behind rayshud's extra buttons
+	"BGPanel3"
+	{
+		"ControlName"	"EditablePanel"
+		"fieldName"		"BGPanel3"
+		"xpos"			"c111"
+		"ypos"			"388"
+		"zpos"			"-55"
+		"wide"			"178"
+		"tall"			"26"
+		"visible"		"1"
+		"bgcolor_override"	"25 25 25 168"
+		"PaintBackgroundType"	"2"
+	}
+
+	// Behind the bottom bar
+	"BGFooter"
+	{
+		"ControlName"	"EditablePanel"
+		"fieldName"		"BGFooter"
+		"xpos"			"0"
+		"ypos"			"420"
+		"zpos"			"-55"
+		"wide"			"f0"
+		"tall"			"60"
+		"visible"		"1"
+		"bgcolor_override"	"25 25 25 168"
+		"PaintBackgroundType"	"0"
 	}
 	
 	"DashboardDimmer"

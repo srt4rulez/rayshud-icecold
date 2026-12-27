@@ -100,4 +100,28 @@
 		"command"		"engine record fix;stop;snd_restart;vgui_cache_res_files 0;hud_reloadscheme;vgui_cache_res_files 1"
 		"tooltip"		"Reload HUD"
 	}
+	"SettingButton"
+	{
+		"label"			"v"
+		"command"		"OpenOptionsDialog"
+		"tooltip"		"#MMenu_Tooltip_Options"
+	}
+	"AdvSettingsButton"
+	{
+		"label"			"f"
+		"command"		"opentf2options"
+		"tooltip"		"#MMenu_Tooltip_AdvOptions"
+	}
+	"SteamWorkshopButton"
+	{
+		"label"			"X"
+		"command"		"engine OpenSteamWorkshopDialog"
+		"tooltip"		"#MMenu_SteamWorkshop"
+	}
+	"MinmodeIconButton"
+	{
+		"label"			";"
+		"command"		"engine incrementvar cl_hud_minmode 0 1 1"
+		"tooltip"		"Toggle Minmode"
+	}
 }
