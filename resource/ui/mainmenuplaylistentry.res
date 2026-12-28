@@ -78,7 +78,6 @@
 		"font"			"Cerbetica24"
 		"textAlignment"	"north"
 		"textinsety"	"17"
-		"allcaps"		"1"
 		"dulltext"		"0"
 		"brighttext"	"0"
 		"default"		"1"

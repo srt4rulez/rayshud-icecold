@@ -46,7 +46,6 @@
 		"textAlignment"		"center"
 		"font"				"HudFontBig"
 		"fgcolor"			"TanLight"
-		"allcaps"			"1"
 	}
 
 	"TextMessage"
@@ -107,7 +106,7 @@
 		"pinCorner"			"2"
 		"visible"			"1"
 		"enabled"			"1"
-		"labelText"			"(E) CONTINUE"
+		"labelText"			"(E) Continue"
 		"textAlignment"		"center"
 		"dulltext"			"0"
 		"brighttext"		"0"

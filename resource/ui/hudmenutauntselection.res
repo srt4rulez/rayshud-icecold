@@ -48,7 +48,6 @@
 		"textAlignment"	"west"
 		"dulltext"		"0"
 		"brighttext"	"0"
-		"allcaps"		"1"
 	}
 
 	"TitleLabelShadow"
@@ -70,7 +69,6 @@
 		"textAlignment"	"west"
 		"dulltext"		"1"
 		"brighttext"	"0"
-		"allcaps"		"1"
 		"pin_to_sibling"	"TitleLabel"
 	}
 

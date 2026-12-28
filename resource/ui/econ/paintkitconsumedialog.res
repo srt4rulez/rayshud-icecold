@@ -25,7 +25,6 @@
 		"tall"			"30"
 		"visible"		"1"
 		"enabled"		"1"
-		"allcaps"		"1"
 		"fgcolor_override" "ColorCyan"
 		"proportionaltoparent"	"1"
 	}
@@ -276,7 +275,6 @@
 		"textinsetx"	"50"
 		"dulltext"		"0"
 		"brighttext"	"0"
-		"allcaps"		"1"
 		"Command"		"accept"
 		"proportionaltoparent"	"1"
 		"sound_depressed"		"UI/buttonclick.wav"

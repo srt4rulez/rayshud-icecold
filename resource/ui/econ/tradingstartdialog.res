@@ -78,7 +78,6 @@
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
-		"allcaps"		"1"
 		"fgcolor_override" "TanLight"
 	}
 
@@ -187,7 +186,6 @@
 			"fgcolor_override" 		"HudOffWhite"
 			"fgcolor" 				"HudOffWhite"
 			
-			"AllCaps"				"1"
 			
 			"pin_to_sibling" 		"subbutton0"
 			"pin_corner_to_sibling" "PIN_TOPLEFT"
@@ -240,7 +238,6 @@
 			"fgcolor_override" 		"HudOffWhite"
 			"fgcolor" 				"HudOffWhite"
 			
-			"AllCaps"				"1"
 			
 			"pin_to_sibling" 		"subbutton1"
 			"pin_corner_to_sibling" "PIN_TOPLEFT"
@@ -297,7 +294,6 @@
 			"fgcolor_override" 		"HudOffWhite"
 			"fgcolor" 				"HudOffWhite"
 			
-			"AllCaps"				"1"
 			
 			"pin_to_sibling" 		"subbutton2"
 			"pin_corner_to_sibling" "PIN_TOPLEFT"
@@ -576,7 +572,6 @@
 		"dulltext"		"0"
 		"brighttext"	"0"
 		"default"		"1"
-		"allcaps"		"1"
 		"Command"		"cancel"
 		"sound_depressed"	"UI/buttonclick.wav"
 		"sound_released"	"UI/buttonclickrelease.wav"

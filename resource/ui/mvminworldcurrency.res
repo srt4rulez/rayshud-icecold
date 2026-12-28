@@ -28,7 +28,6 @@
 		"visible"			"1"
 		"enabled"			"1"
 		"textAlignment"		"west"
-		"allcaps"			"1"
 		"fgcolor"			"TanLight"
 		"labelText"			"On ground"
 	}

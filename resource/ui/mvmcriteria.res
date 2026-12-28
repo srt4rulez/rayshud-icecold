@@ -543,7 +543,6 @@
 			"wide"				"400"
 			"tall"				"26"
 			"fgcolor_override"	"TanLight"
-			"allcaps"			"1"
 		}
 
 		"CompleteLabel"
@@ -559,7 +558,6 @@
 			"wide"				"100"
 			"tall"				"24"
 			"fgcolor_override"	"TanLight"
-			"allcaps"			"1"
 		}
 
 		"TourLevelImage"

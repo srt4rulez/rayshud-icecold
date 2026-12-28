@@ -22,7 +22,6 @@
 		"brighttext"	"0"
 		"command"		"jointeam spectate"
 		"font"			"Cerbetica20"
-		"allcaps"		"1"
 	}
 
 	"JoinAutoHintIcon"

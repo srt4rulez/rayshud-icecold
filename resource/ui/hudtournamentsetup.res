@@ -34,7 +34,6 @@
 		"wrap"			"0"
 		"labelText"		"%tournamentstatelabel%"
 		"textAlignment"	"center"
-		"allcaps"		"1"
 	}
 
 	"TournamentTeamNameLabel"
@@ -110,7 +109,6 @@
 		"default"		"1"
 		"font"			"Cerbetica12"
 		"fgcolor"		"ColorRed"
-		"allcaps"		"1"
 
 		"defaultBgColor_override"	"Blank"
 		"defaultFgColor_override" 	"TanLight"

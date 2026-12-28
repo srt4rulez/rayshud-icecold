@@ -312,7 +312,6 @@
 		"pinCorner"			"0"
 		"visible"			"1"
 		"enabled"			"1"
-		"allcaps"			"1"
 	}
 	
 	"ServerLabel"
@@ -330,7 +329,6 @@
 		"pinCorner"			"0"
 		"visible"			"1"
 		"enabled"			"1"
-		"allcaps"			"1"
 
 		"pin_to_sibling"		"MapName"
 		"pin_corner_to_sibling"	"PIN_TOPLEFT"
@@ -352,7 +350,6 @@
 		"pinCorner"			"0"
 		"visible"			"1"
 		"enabled"			"1"
-		"allcaps"			"1"
 
 		"pin_to_sibling"		"BlueScoreBG"
 		"pin_corner_to_sibling"	"PIN_BOTTOMLEFT"

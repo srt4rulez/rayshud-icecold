@@ -29,7 +29,6 @@
 		"font"					"HudFontMedium"
 		"fgcolor_override"		"TanLight"
 		"mouseinputenabled"		"0"
-		"allcaps"				"1"
 	}
 
 	"ShowExplanationsButton"
@@ -130,7 +129,6 @@
 		"mouseinputenabled"		"1"
 		"keyboardinputenabled"	"0"
 		"actionsignallevel"		"1"
-		"allcaps"				"1"
 		"defaultBgColor_override"	"GreenSolid"
 		"armedBgColor_override"		"CreditsGreen"
 

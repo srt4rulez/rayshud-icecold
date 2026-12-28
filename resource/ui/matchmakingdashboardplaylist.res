@@ -29,7 +29,6 @@
 		"font"					"HudFontMedium"
 		"fgcolor_override"		"TanLight"
 		"mouseinputenabled"		"0"
-		"allcaps"				"1"
 	}
 
 	"playlist"

@@ -101,7 +101,6 @@
 		"enabled"			"1"
 		"wrap"				"0"
 		"fgcolor_override"	"TanLight"
-		"allcaps"			"1"
 	}
 
 	"CurPageLabel"

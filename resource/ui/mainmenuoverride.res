@@ -470,7 +470,6 @@
 			"pinCorner"		"0"
 			"visible"		"1"
 			"enabled"		"1"
-			"allcaps"		"1"
 			"fgcolor"		"TanLight"
 			"auto_wide_tocontents" "1"
 		}
@@ -759,7 +758,6 @@
 				"paintbackground" 	"0"
 				"fgcolor_override"	"TanLight"
 				"labelText"		"%motdheader%"
-				"allcaps"		"1"
 			}
 		}
 

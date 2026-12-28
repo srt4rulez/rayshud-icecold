@@ -46,7 +46,6 @@
 		"textAlignment"	"center"
 		"font"			"HudFontBig"
 		"fgcolor"		"TanLight"
-		"allcaps"		"1"
 	}
 
 	"MapInfoType"

@@ -47,7 +47,6 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"textAlignment"	"west"
-		"allcaps"		"1"
 		"fgcolor"		"TanLight"
 		"labelText"		"#TF_PVE_Currency"
 	}

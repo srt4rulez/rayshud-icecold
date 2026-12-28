@@ -151,7 +151,6 @@
 		"enabled"		"1"
 		"wrap"			"1"
 		"centerwrap"	"1"
-		"allcaps"		"1"
 		"fgcolor"		"TanLight"
 	}
 
@@ -559,7 +558,6 @@
 		"dulltext"		"0"
 		"brighttext"	"0"
 		"default"		"1"
-		"allcaps"		"1"
 		"Command"		"addtocart"
 
 		"sound_depressed"	"UI/buttonclick.wav"

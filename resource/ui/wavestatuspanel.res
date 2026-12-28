@@ -35,7 +35,6 @@
 		"visible"				"1"
 		"enabled"				"1"
 		"textAlignment"			"east"
-		"allcaps"				"1"
 		"labelText"				"%wave_count%"
 	}
 
@@ -53,7 +52,6 @@
 		"visible"				"1"
 		"enabled"				"1"
 		"textAlignment"			"east"
-		"allcaps"				"1"
 		"labelText"				"%wave_count%"
 		"pin_to_sibling"		"WaveCountLabel"
 	}

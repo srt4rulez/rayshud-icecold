@@ -584,7 +584,6 @@
 			"visible"			"1"
 			"enabled"			"1"
 			"wrap"				"0"
-			"allcaps"			"1"
 			"fgcolor_override"	"ColorCyan"
 		}
 

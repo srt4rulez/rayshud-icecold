@@ -16,7 +16,8 @@ My personal version of [rayshud](https://github.com/raysfire/rayshud), a Team Fo
 - **MvM Spy disguise:** the credits move up while you're disguised, so the disguise panel no longer covers them. The disguise panel is also slightly taller, to match the credits boxes.
 - **MvM Mission Complete screen:** no longer opens as an empty backdrop with no way to close it. There is always a **Done** button.
 - **Control points:** the A to E letters, and the point names on Steel, use rayshud's font instead of TF2's.
-- **Hotkeys:** are all shown the same way, like **(E) CONTINUE**. That includes the welcome, map info and movie screens, team and class selection, round info, the loadout and the store. Most of these keys already worked, but some screens never told you, and the others each showed it differently.
+- **Hotkeys:** are all shown the same way, like **(E) Continue**. That includes the welcome, map info and movie screens, team and class selection, round info, the loadout and the store. Most of these keys already worked, but some screens never told you, and the others each showed it differently.
+- **Normal casing:** menus, buttons, meters and titles use normal casing, like "Community Market", instead of a mix of capitals and normal text. Names like BLU, RED and KDR stay in capitals. If you play in another language, some of these may show in English.
 - **Accent color:** can be changed in HUD Options, for anyone who'd like something other than cyan. The MvM upgrade station follows it too. Pick one, then click **Restart to apply**, which closes TF2 and opens it again. If you're in a match, you'll leave it.
 - **Damage color:** HUD Options now marks the one you picked.
 

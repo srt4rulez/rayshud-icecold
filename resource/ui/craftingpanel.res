@@ -191,7 +191,6 @@
 			"enabled"		"1"
 			"fgcolor"		"TanLight"
 			"wrap"			"1"
-			"allcaps"		"1"
 		}
 
 		"RecipeInputStringLabel"
@@ -273,7 +272,6 @@
 			"dulltext"		"0"
 			"brighttext"	"0"
 			"Command"		"craft"
-			"allcaps"		"1"
 
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"

@@ -73,7 +73,6 @@
 		"font"			"Cerbetica32"
 		"visible"		"1"
 		"enabled"		"1"
-		"allcaps"		"1"
 		"fgcolor_override"	"TanLight"
 	}
 
@@ -91,13 +90,12 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"tabPosition"	"3"
-		"labelText"		"(1) FIGHT!"
+		"labelText"		"(1) Fight!"
 		"textAlignment"	"center"
 		"dulltext"		"0"
 		"brighttext"	"0"
 		"command"		"jointeam spectate"
 		"font"			"Cerbetica20"
-		"allcaps"		"1"
 		
 		"pin_to_sibling"			"mapname"
 		"pin_corner_to_sibling"		"PIN_TOPLEFT"
@@ -131,7 +129,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"tabPosition"	"3"
-		"labelText"		"(2) SPECTATE"
+		"labelText"		"(2) Spectate"
 		"textAlignment"	"center"
 		"dulltext"		"0"
 		"brighttext"	"0"

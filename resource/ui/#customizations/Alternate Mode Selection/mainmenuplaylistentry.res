@@ -77,7 +77,6 @@
 		"use_proportional_insets" "1"
 		"font"			"HudFontSmallishBold"
 		"textAlignment"	"center"
-		"allcaps"		"1"
 		"dulltext"		"0"
 		"brighttext"	"0"
 		"default"		"1"

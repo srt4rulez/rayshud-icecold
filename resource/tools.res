@@ -43,7 +43,6 @@
 				"paintbackground" 		"0"
 				"fgcolor_override"		"TanLight"
 				"labelText"				"#TF_OptionCategory_HUD"
-				"allcaps"				"1"
 			}
 		}
 

@@ -118,7 +118,6 @@
 			"actionsignallevel"		"2"
 			"proportionaltoparent"	"1"
 			"paintbackground"		"1"
-			"allcaps"				"1"
 			
 			"border_default"		"NoBorder"
 			"border_armed"			"CyanBorderThick"
@@ -242,7 +241,6 @@
 			"actionsignallevel"		"2"
 			"proportionaltoparent"	"1"
 			"paintbackground"		"1"
-			"allcaps"				"1"
 			
 			"border_default"		"NoBorder"
 			"border_armed"			"CyanBorderThick"

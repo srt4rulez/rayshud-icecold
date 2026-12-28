@@ -373,7 +373,6 @@
 		"pinCorner"					"0"
 		"visible"					"1"
 		"enabled"					"1"
-		"allcaps"					"1"
 
 		"pin_to_sibling"			"ShowCraftingButton"
 		"pin_corner_to_sibling"		"4"
@@ -471,7 +470,6 @@
 		"visible"					"1"
 		"enabled"					"1"
 		"wrap"						"0"
-		"allcaps"					"1"
 
 		"pin_to_sibling"			"ShowTradeButton"
 		"pin_corner_to_sibling"		"4"

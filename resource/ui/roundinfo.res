@@ -47,7 +47,6 @@
 		"textAlignment"	"center"
 		"font"			"HudFontMedium"
 		"fgcolor"		"TanLight"
-		"allcaps"		"1"
 	}
 
 	"Mapname"
@@ -67,7 +66,6 @@
 		"textAlignment"	"center"
 		"font"			"HudFontSmallishBold"
 		"fgcolor"		"TanLight"
-		"allcaps"		"1"
 	}
 
 	"RoundContinue"
@@ -83,7 +81,7 @@
 		"pinCorner"		"2"
 		"visible"		"1"
 		"enabled"		"1"
-		"labelText"		"(E) CONTINUE"
+		"labelText"		"(E) Continue"
 		"textAlignment"	"center"
 		"dulltext"		"0"
 		"brighttext"	"0"

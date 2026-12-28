@@ -64,7 +64,6 @@
 		"visible"			"1"
 		"enabled"			"1"
 		"textAlignment"		"west"
-		"allcaps"			"1"
 		"labelText"			"#TF_Spell_Athletic"
 	}
 

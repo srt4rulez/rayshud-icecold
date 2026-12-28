@@ -276,7 +276,6 @@
 			"scaleImage"		"1"
 			"font"				"HudFontSmallest"
 			"fgcolor"			"TanLight"
-			"allcaps"			"1"
 
 			"defaultBgColor_override"	"TanDarker"
 			"defaultFgColor_override"	"TanLight"
