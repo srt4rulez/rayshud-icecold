@@ -44,6 +44,8 @@ Takes about 30 seconds. A pass is `0 new problem(s), 3 found in total`. The 3 co
 - The game overrides some text and visibility from code. For example, it sets the Back and Watch Movie button text on the map info screen, so `(Q)` and `(W)` are separate labels in `mapinfomenu.res`.
 - On class selection, TF2's wall, floor, chalkboard and the boxes around the class pictures are one 3D model (`MenuBG`), so it's all or nothing. This fork hides it and draws its own tint and tips panel. Tip rows come from `classtipsitem.res` and have a fixed height that fits two lines, so a narrower tips list cuts long tips off. The tips scrollbar is set in `classtipslist.res`, because the game can leave it without a position at first.
 - Panel tints look weaker in game than their alpha suggests: `0 0 0 185` still lets about half the brightness through, and `0 0 0 230` about a third.
+- The class selection bars are solid because MvM's wave display is behind them. The HUD can't hide it while that menu is open, and that menu has no MvM-only settings. The bottom one is tall enough to cover the control points and the bomb icon, which start about 62 units from the bottom.
+- The Spy disguise panel shares its corner with the MvM credits, so `HudSpyDisguiseFadeIn` in `hudanimations_custom.txt` moves the credits above the canteen, and `HudCreditsToCorner` moves them back. If you change the credits' position, change it there too. The canteen can't be animated, because every item meter has the same panel name.
 - Hotkeys are written `(E) CONTINUE`: key first, round brackets, capitals. An `&` before a letter makes it the hotkey. Where the label has no `&`, a hidden button such as `teambutton0SC` does the work. The page arrows and class number buttons are left as they were.
 - Play and Start Search can't have hotkeys. The game turns off keyboard input on the whole Play bar, the main menu behind it doesn't support hotkeys, and there is no console command that opens it.
 
@@ -76,6 +78,5 @@ Change `mainmenuoverride.res` in both places: `resource/ui/` and `resource/ui/#c
 
 ## Left for later
 
-- MvM Mission Complete screen: confirm in a real match that the results panel shows and Done works, including the Mann Up loot version. To test it locally, bind `tf_mvm_force_victory` to a key. Running it with the console open jams the mouse and console.
-- MvM respawn text: "Respawn in X seconds" can sit under the wave display when dead. The fix is to lower `ReinforcementsLabel` and `BuyBackLabel` in the `if_mvm` blocks of `spectatortournament.res` (the one MvM uses) and `spectator.res`. Parked because the user couldn't reproduce the overlap in a local game.
+- MvM Mission Complete screen: works in a real Boot Camp match. The Mann Up loot version still needs checking. To test it locally, bind `tf_mvm_force_victory` to a key. Running it with the console open jams the mouse and console.
 - README screenshots, in `.github/screenshots`, as before and after pairs. The user takes them. For the "before" shots, temporarily switch the HUD to an older commit, then switch back.

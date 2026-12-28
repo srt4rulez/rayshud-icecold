@@ -239,7 +239,7 @@
 		"visible"				"1"
 		"enabled"				"1"
 		"xpos"					"r150"
-		"ypos"					"r35"
+		"ypos"					"r45"
 		"zpos"					"10"
 		"wide"					"150"
 		"tall"					"170"
