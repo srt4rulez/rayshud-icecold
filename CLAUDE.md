@@ -20,6 +20,7 @@ A personal fork of [rayshud](https://github.com/raysfire/rayshud), a Team Fortre
 - **Loadout screen:** Reload HUD doesn't refresh it, because the game builds it once and keeps it. Restart with `_restart`.
 - **Colors, fonts and new images:** need a full restart. `_restart` in the console closes TF2 and opens it again.
 - **Never suggest Ctrl+Shift+Alt+R.** It crashes the game.
+- **MvM revive panel:** a bot Medic can revive you on a local server. Start a wave as Heavy and stay in spawn. Run `sv_cheats 1`, look at the floor ahead and run `bot -team red -class medic -name doc -frozen -teleport`. Look at its shins and run `bot_mimic_yaw_offset 180; bot_mimic 1; wait 20; bot_mimic 0`, then `bot_forcefireweapon tf_weapon_medigun`, then `kill`.
 
 ## Checking files
 
@@ -44,6 +45,7 @@ Takes about 30 seconds. A pass is `0 new problem(s), 3 found in total`. The 3 co
 - The game overrides some text and visibility from code. For example, it sets the Back and Watch Movie button text on the map info screen, so `(Q)` and `(W)` are separate labels in `mapinfomenu.res`.
 - On class selection, TF2's wall, floor, chalkboard and the boxes around the class pictures are one 3D model (`MenuBG`), so it's all or nothing. This fork hides it and draws its own tint and tips panel. Tip rows come from `classtipsitem.res` and have a fixed height that fits two lines, so a narrower tips list cuts long tips off. The tips scrollbar is set in `classtipslist.res`, because the game can leave it without a position at first.
 - Panel tints look weaker in game than their alpha suggests: `0 0 0 185` still lets about half the brightness through, and `0 0 0 230` about a third.
+- On the MvM revive panel (`revivedialog.res`), `ConfirmButton` is the game's Decline button and `CancelButton` is Hide, which only closes the panel. The game turns off keyboard input there, so neither can have a hotkey.
 - The class selection bars are solid because MvM's wave display is behind them. The HUD can't hide it while that menu is open, and that menu has no MvM-only settings. The bottom one is tall enough to cover the control points and the bomb icon, which start about 62 units from the bottom.
 - The Spy disguise panel shares its corner with the MvM credits, so `HudSpyDisguiseFadeIn` in `hudanimations_custom.txt` moves the credits above the canteen, and `HudCreditsToCorner` moves them back. If you change the credits' position, change it there too. The canteen can't be animated, because every item meter has the same panel name.
 - Hotkeys are written `(E) Continue`: key first, round brackets, normal casing. An `&` before a letter makes it the hotkey. Where the label has no `&`, a hidden button such as `teambutton0SC` does the work. The page arrows and class number buttons are left as they were.

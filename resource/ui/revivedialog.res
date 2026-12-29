@@ -57,15 +57,15 @@
 			"fgcolor_override"	"ColorCyan"
 		}
 		
-		// sigsegv: added this
+		// Closes the panel without refusing the revive. ConfirmButton is the game's Decline button.
 		"CancelButton"
 		{
 			"ControlName"			"CExButton"
 			"fieldName"				"CancelButton"
-			"xpos"					"90"
-			"ypos"					"43"
+			"xpos"					"115"
+			"ypos"					"45"
 			"zpos"					"20"
-			"wide"					"70"
+			"wide"					"90"
 			"tall"					"20"
 			"autoResize"			"0"
 			"pinCorner"				"0"
@@ -93,10 +93,10 @@
 		{
 			"ControlName"		"CExButton"
 			"fieldName"			"ConfirmButton"
-			"xpos"				"60"
+			"xpos"				"15"
 			"ypos"				"45"
 			"zpos"				"20"
-			"wide"				"100"
+			"wide"				"90"
 			"tall"				"20"
 			"autoResize"		"0"
 			"pinCorner"			"0"
@@ -104,7 +104,7 @@
 			"enabled"			"1"
 			"tabPosition"		"0"
 			"labelText"			"#ConfirmButtonText"
-			"font"				"ReplayBrowserSmallest"
+			"font"				"Cerbetica18"
 			"textAlignment"		"center"
 			"textinsetx"		"50"
 			"dulltext"			"0"
@@ -112,8 +112,8 @@
 			"Command"			"confirm"
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
-			"border_default"			"NoBorder"
-			"border_armed"				"NoBorder"
+			"border_default"			"Econ.Button.Border.Default"
+			"border_armed"				"Econ.Button.Border.Armed"
 			"armedBgColor_override"		"Econ.Button.ArmedBgColor"
 			"armedFgColor_override"		"Econ.Button.ArmedFgColor"
 			"depressedBgColor_override"	"Econ.Button.DepressedBgColor"
@@ -124,7 +124,7 @@
 		{
 			"ControlName"		"EditablePanel"
 			"fieldName"			"SpectatorGUIHealth"
-			"xpos"				"88"
+			"xpos"				"82"
 			"ypos"				"59"
 			"zpos"				"20"
 			"wide"				"48"
