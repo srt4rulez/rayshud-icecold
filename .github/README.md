@@ -12,7 +12,7 @@ My personal version of [rayshud](https://github.com/raysfire/rayshud), a Team Fo
 - **Class selection:** shows the class models, like TF2's own menu, but with the map behind them instead of the beige room and chalkboard. The top and bottom bars are solid, so the MvM wave display and control points don't show through them. I think it looks better and is easier to read than rayshud's version. The class tips sit in a dark panel that's wide enough to stop long ones being cut off. It still uses rayshud's font and has hotkeys.
 - **MvM scoreboard:** shows the mission's difficulty above its name, which rayshud left out.
 - **MvM upgrade station:** uses deep teal cards to match the HUD, instead of TF2's brown and orange. The upgrade names and prices are also slightly smaller.
-- **MvM credits box:** says "On ground" instead of "Missed", because it counts credits you can still pick up. During a wave, red means some are gone for good.
+- **MvM credits box:** says "Remaining" instead of "Missed", because it counts credits you can still pick up. During a wave, red means some are gone for good.
 - **MvM Spy disguise:** the credits move up while you're disguised, so the disguise panel no longer covers them. The disguise panel is also slightly taller, to match the credits boxes.
 - **MvM Mission Complete screen:** no longer opens as an empty backdrop with no way to close it. There is always a **Done** button.
 - **Control points:** the A to E letters, and the point names on Steel, use rayshud's font instead of TF2's.

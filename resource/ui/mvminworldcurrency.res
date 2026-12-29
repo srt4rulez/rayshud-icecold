@@ -29,7 +29,7 @@
 		"enabled"			"1"
 		"textAlignment"		"west"
 		"fgcolor"			"TanLight"
-		"labelText"			"On ground"
+		"labelText"			"Remaining"
 	}
 
 	"CurrencyGood"
