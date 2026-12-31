@@ -578,7 +578,7 @@
 			"xpos"				"0"
 			"ypos"				"10"
 			"wide"				"550"
-			"tall"				"20"
+			"tall"				"24"
 			"autoResize"		"0"
 			"pinCorner"			"0"
 			"visible"			"1"
