@@ -293,7 +293,7 @@
 		"ControlName"	"CExLabel"
 		"fieldName"		"ReinforcementsLabel"
 		"xpos"			"0"
-		"ypos"			"50"
+		"ypos"			"90"
 		"wide"			"f0"
 		"tall"			"25"
 		"autoResize"	"0"
@@ -303,11 +303,6 @@
 		"labelText"		"#game_respawntime_in_secs"
 		"textAlignment"	"center"
 		"font"			"HudFontMedium"
-
-		if_mvm
-		{
-			"ypos"		"90"
-		}
 	}
 
 	"BuyBackLabel"

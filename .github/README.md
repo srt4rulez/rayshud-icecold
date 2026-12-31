@@ -14,6 +14,7 @@ My personal version of [rayshud](https://github.com/raysfire/rayshud), a Team Fo
 - **MvM upgrade station:** uses deep teal cards to match the HUD, instead of TF2's brown and orange. The upgrade names and prices are also slightly smaller.
 - **MvM credits box:** says "Remaining" instead of "Missed", because it counts credits you can still pick up. During a wave, red means some are gone for good.
 - **MvM Spy disguise:** the credits move up while you're disguised, so the disguise panel no longer covers them. The disguise panel is also slightly taller, to match the credits boxes.
+- **MvM respawn timer:** always sits below the wave display. Sometimes it used to cover it.
 - **MvM revive panel:** shows **Decline** and **Hide** side by side. Hide used to cover Decline, so you could not read it.
 - **MvM Mission Complete screen:** no longer opens as an empty backdrop with no way to close it. There is always a **Done** button.
 - **Control points:** the A to E letters, and the point names on Steel, use rayshud's font instead of TF2's.
